@@ -1,0 +1,20 @@
+{
+  "model_name": "Residential_Property_Valuation_Pipeline",
+  "version": "v1.0.0_hgb",
+  "framework": "scikit-learn 1.6+",
+  "algorithm": "HistGradientBoostingRegressor",
+  "training_samples": 4199,
+  "validation_mae_usd": 33113.9,
+  "validation_r2": 0.9712,
+  "test_mae_usd": 35011.56,
+  "test_r2": 0.9624,
+  "features": [
+    "sq_footage",
+    "bedrooms",
+    "bathrooms",
+    "age_years",
+    "zipcode"
+  ],
+  "sha256_checksum": "56fd4149eeefe88b10b0d31870243f60770c162c5dea842ef8d0b7a54731064d",
+  "created_at": "2026-11-02 05:59:09 UTC"
+}

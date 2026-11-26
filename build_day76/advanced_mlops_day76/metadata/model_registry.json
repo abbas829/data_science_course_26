@@ -1,0 +1,152 @@
+{
+    "models": {
+        "house_price_valuation": [
+            {
+                "version": "1.0.0",
+                "stage": "Production",
+                "artifact_path": "artifacts/candidate_pipeline.joblib",
+                "sha256": "cd17087a150e4179c958c65e1cab711bdb8de28e4d327ad118a5613d167f986f",
+                "metrics": {
+                    "mae": 29983.38,
+                    "r2": 0.9195
+                },
+                "registered_utc": "2026-10-31T03:11:34.681293+00:00",
+                "promoted_by": "MLOps_Gatekeeper",
+                "promoted_utc": "2026-10-31T03:11:34.695784+00:00",
+                "rollback_restored_utc": "2026-10-31T03:11:35.105045+00:00"
+            },
+            {
+                "version": "1.0.1",
+                "stage": "Rejected",
+                "artifact_path": "artifacts/failing_pipeline.joblib",
+                "sha256": "00000000000000000000",
+                "metrics": {
+                    "mae": 99999.0,
+                    "r2": -1.5
+                },
+                "registered_utc": "2026-10-31T03:11:34.709222+00:00"
+            },
+            {
+                "version": "1.1.0",
+                "stage": "Quarantined_Rollback",
+                "artifact_path": "advanced_mlops_day76\\artifacts\\challenger_pipeline.joblib",
+                "sha256": "39163a01fb34311df52ae67f94392b7b79035867b933dc8e8d5ff252cb24fd31",
+                "metrics": {
+                    "mae": 29583.41,
+                    "r2": 0.9213
+                },
+                "registered_utc": "2026-10-31T03:11:35.070969+00:00",
+                "promoted_by": "MLOps_Gatekeeper",
+                "promoted_utc": "2026-10-31T03:11:35.086747+00:00"
+            }
+        ],
+        "capstone_house_valuation": [
+            {
+                "version": "1.9.0",
+                "stage": "Production",
+                "artifact_path": "advanced_mlops_day76\\artifacts\\capstone_candidate_v2.0.0.joblib",
+                "sha256": "8943cf83c7bfef1f58e5a8da49e739c63b4c05581be0fd784c742b93992ec084",
+                "metrics": {
+                    "mae": 22400.0,
+                    "r2": 0.845
+                },
+                "registered_utc": "2026-10-31T03:11:47.461361+00:00",
+                "promoted_by": "Historical_Baseline",
+                "promoted_utc": "2026-10-31T03:11:47.477692+00:00",
+                "rollback_restored_utc": "2026-10-31T03:11:47.522922+00:00"
+            },
+            {
+                "version": "2.0.0",
+                "stage": "Quarantined_Rollback",
+                "artifact_path": "advanced_mlops_day76\\artifacts\\capstone_candidate_v2.0.0.joblib",
+                "sha256": "8943cf83c7bfef1f58e5a8da49e739c63b4c05581be0fd784c742b93992ec084",
+                "metrics": {
+                    "mae": 29373.95,
+                    "r2": 0.9224
+                },
+                "registered_utc": "2026-10-31T03:11:47.492230+00:00",
+                "promoted_by": "Autonomous_MLOps_Engine",
+                "promoted_utc": "2026-10-31T03:11:47.507142+00:00"
+            }
+        ]
+    },
+    "audit_log": [
+        {
+            "action": "REGISTER_CANDIDATE",
+            "model": "house_price_valuation",
+            "version": "1.0.0",
+            "status": "Approved",
+            "timestamp": "2026-10-31T03:11:34.681293+00:00"
+        },
+        {
+            "action": "PROMOTE_TO_PRODUCTION",
+            "model": "house_price_valuation",
+            "version": "1.0.0",
+            "approver": "MLOps_Gatekeeper",
+            "timestamp": "2026-10-31T03:11:34.695784+00:00"
+        },
+        {
+            "action": "REGISTER_CANDIDATE",
+            "model": "house_price_valuation",
+            "version": "1.0.1",
+            "status": "Rejected",
+            "timestamp": "2026-10-31T03:11:34.709222+00:00"
+        },
+        {
+            "action": "REGISTER_CANDIDATE",
+            "model": "house_price_valuation",
+            "version": "1.1.0",
+            "status": "Approved",
+            "timestamp": "2026-10-31T03:11:35.070969+00:00"
+        },
+        {
+            "action": "PROMOTE_TO_PRODUCTION",
+            "model": "house_price_valuation",
+            "version": "1.1.0",
+            "approver": "MLOps_Gatekeeper",
+            "timestamp": "2026-10-31T03:11:35.086747+00:00"
+        },
+        {
+            "action": "EMERGENCY_ROLLBACK",
+            "model": "house_price_valuation",
+            "from_version": "1.1.0",
+            "to_version": "1.0.0",
+            "timestamp": "2026-10-31T03:11:35.105045+00:00"
+        },
+        {
+            "action": "REGISTER_CANDIDATE",
+            "model": "capstone_house_valuation",
+            "version": "1.9.0",
+            "status": "Approved",
+            "timestamp": "2026-10-31T03:11:47.461361+00:00"
+        },
+        {
+            "action": "PROMOTE_TO_PRODUCTION",
+            "model": "capstone_house_valuation",
+            "version": "1.9.0",
+            "approver": "Historical_Baseline",
+            "timestamp": "2026-10-31T03:11:47.477692+00:00"
+        },
+        {
+            "action": "REGISTER_CANDIDATE",
+            "model": "capstone_house_valuation",
+            "version": "2.0.0",
+            "status": "Approved",
+            "timestamp": "2026-10-31T03:11:47.492230+00:00"
+        },
+        {
+            "action": "PROMOTE_TO_PRODUCTION",
+            "model": "capstone_house_valuation",
+            "version": "2.0.0",
+            "approver": "Autonomous_MLOps_Engine",
+            "timestamp": "2026-10-31T03:11:47.507142+00:00"
+        },
+        {
+            "action": "EMERGENCY_ROLLBACK",
+            "model": "capstone_house_valuation",
+            "from_version": "2.0.0",
+            "to_version": "1.9.0",
+            "timestamp": "2026-10-31T03:11:47.522922+00:00"
+        }
+    ]
+}

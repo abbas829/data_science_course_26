@@ -1,0 +1,48 @@
+{
+    "model_name": "house_price_prediction_pipeline",
+    "model_version": "1.0.0",
+    "task": "regression",
+    "algorithm": "RandomForestRegressor",
+    "random_state": 42,
+    "target_column": "price",
+    "feature_columns": [
+        "area_sqft",
+        "bedrooms",
+        "bathrooms",
+        "age_years",
+        "distance_to_city_km",
+        "location",
+        "property_type"
+    ],
+    "numeric_features": [
+        "area_sqft",
+        "bedrooms",
+        "bathrooms",
+        "age_years",
+        "distance_to_city_km"
+    ],
+    "categorical_features": [
+        "location",
+        "property_type"
+    ],
+    "created_timestamp_utc": "2026-10-31T01:08:22.069892+00:00",
+    "evaluation_metrics": {
+        "mae": 30201.85163893492,
+        "rmse": 38044.36317002041,
+        "r2_score": 0.908486835399038
+    },
+    "environment": {
+        "python_version": "3.13.7",
+        "platform": "Windows-11-10.0.22621-SP0",
+        "scikit_learn_version": "1.8.0",
+        "numpy_version": "2.4.2",
+        "pandas_version": "3.0.1",
+        "joblib_version": "1.5.3"
+    },
+    "artifact_filename": "house_price_pipeline.joblib",
+    "data_lineage": {
+        "training_records": 960,
+        "test_records": 240,
+        "train_data_source": "synthetic_house_prices.csv"
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "project_name": "Autonomous_House_Price_Lifecycle",
+    "execution_status": "COMPLETED_SUCCESSFULLY",
+    "timestamp_utc": "2026-10-31T03:11:47.559563+00:00",
+    "training_records": 1600,
+    "validation_records": 500,
+    "baseline_mae": 109231.0,
+    "candidate_mae": 29373.95,
+    "candidate_r2": 0.9224,
+    "relative_improvement_pct": 73.11,
+    "artifact_sha256": "8943cf83c7bfef1f58e5a8da49e739c63b4c05581be0fd784c742b93992ec084",
+    "drift_audit": {
+        "feature": "area_sqft",
+        "psi": 0.5292,
+        "ks_pvalue": "1.0991e-30",
+        "recommendation": "INVESTIGATE"
+    },
+    "registry_active_version": "1.9.0",
+    "total_execution_seconds": 1.16
+}

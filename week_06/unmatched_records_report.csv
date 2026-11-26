@@ -1,0 +1,5 @@
+anomaly_type,count,description
+Orphan Orders,150,Orders referencing non-existent customer IDs
+Dormant Customers,200,Customers who have placed 0 orders
+Dead Inventory,40,Catalog products with 0 purchases
+Orphan Marketing Leads,250,Campaign leads without customer accounts

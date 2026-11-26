@@ -1,0 +1,24 @@
+{
+    "model_name": "capstone_house_pipeline",
+    "model_version": "1.0.0",
+    "status": "VALIDATED_AND_DEPLOYED",
+    "training_samples": 960,
+    "test_samples": 240,
+    "evaluation_metrics": {
+        "MAE": "$29,091.30",
+        "RMSE": "$36,491.66",
+        "R2": "0.9147"
+    },
+    "artifacts": {
+        "pipeline_file": "D:\\data_science_course_26\\build_day75\\mlops_day75_project\\artifacts\\capstone_house_pipeline.joblib",
+        "metadata_file": "D:\\data_science_course_26\\build_day75\\mlops_day75_project\\artifacts\\capstone_house_metadata.json",
+        "batch_predictions": "D:\\data_science_course_26\\build_day75\\mlops_day75_project\\data\\capstone_house_batch_predictions.csv"
+    },
+    "drift_audit": {
+        "feature": "area_sqft",
+        "psi_score": 0.4222,
+        "ks_pvalue": "3.0402e-16",
+        "recommendation": "Monitor closely: moderate covariate shift detected."
+    },
+    "total_workflow_duration_seconds": 0.82
+}

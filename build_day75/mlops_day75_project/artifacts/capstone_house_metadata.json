@@ -1,0 +1,19 @@
+{
+    "project": "Capstone A - House Price Valuation",
+    "version": "1.0.0",
+    "created_utc": "2026-10-31T01:08:38.983569+00:00",
+    "metrics": {
+        "mae": 29091.3,
+        "rmse": 36491.66,
+        "r2": 0.9147
+    },
+    "features": [
+        "area_sqft",
+        "bedrooms",
+        "bathrooms",
+        "age_years",
+        "distance_to_city_km",
+        "location",
+        "property_type"
+    ]
+}

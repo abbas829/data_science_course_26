@@ -1,0 +1,40 @@
+{
+    "timestamp_utc": "2026-10-31T03:11:24.050073+00:00",
+    "total_rows": 605,
+    "total_columns": 8,
+    "duplicate_rows": 5,
+    "validation_passed": false,
+    "checks": {
+        "required_columns": {
+            "passed": true,
+            "details": []
+        },
+        "missingness": {
+            "passed": true,
+            "rates": {
+                "area_sqft": 0.0,
+                "bedrooms": 0.0,
+                "bathrooms": 0.0,
+                "age_years": 0.0165,
+                "distance_to_city_km": 0.0,
+                "location": 0.0281,
+                "property_type": 0.0,
+                "price": 0.0
+            }
+        },
+        "numeric_ranges": {
+            "passed": false,
+            "violations": {
+                "age_years": 1
+            }
+        },
+        "categorical_domains": {
+            "passed": false,
+            "unexpected": {
+                "location": [
+                    "Waterfront"
+                ]
+            }
+        }
+    }
+}

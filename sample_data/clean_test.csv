@@ -1,0 +1,6 @@
+customer_id,name,age,gender,city,income,monthly_spending,purchase_frequency,credit_score,signup_date,customer_segment,satisfaction_score
+12140,Sara Butt,45.0,Female,Islamabad,91200.0,1489.67,6,,2024-08-27,Silver,4.0
+13942,Nida Raza,26.0,Female,Quetta,92100.0,2096.44,4,796.0,2020-04-29,Silver,2.9
+11604,Sana Khan,46.0,Non-Binary,Faisalabad,54800.0,1419.87,5,702.0,2022-07-19,Gold,3.8
+12873,Omar Iqbal,49.0,Male,Lahore,23200.0,478.0,7,670.0,2022-02-17,Silver,4.1
+10587,Omar Abbasi,70.0,Female,Quetta,29700.0,1092.89,9,753.0,2024-09-08,Silver,3.0

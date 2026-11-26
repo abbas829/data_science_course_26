@@ -1,0 +1,7 @@
+Check Name,Target Column,Criterion,Violations Found,Status
+Primary Key Uniqueness,customer_id,0 duplicate IDs,0,PASS
+Exact Row Duplication,All columns,0 duplicate rows,0,PASS
+Age Domain Validity,age,0 <= age <= 120,0,PASS
+Satisfaction Range Validity,satisfaction_score,1 <= score <= 5,0,PASS
+Income Non-Negativity,income,income >= 0,0,PASS
+Temporal Logic Invariance,"signup_date, last_purchase_date",signup <= last_purchase,0,PASS

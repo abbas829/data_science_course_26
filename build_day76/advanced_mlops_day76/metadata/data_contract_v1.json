@@ -1,0 +1,59 @@
+{
+    "contract_name": "real_estate_valuation_contract",
+    "contract_version": "1.0.0",
+    "target": {
+        "name": "price",
+        "type": "float",
+        "units": "USD",
+        "min": 50000.0,
+        "max": 2000000.0
+    },
+    "features": {
+        "area_sqft": {
+            "type": "float",
+            "units": "square_feet",
+            "min": 300.0,
+            "max": 10000.0
+        },
+        "bedrooms": {
+            "type": "int",
+            "units": "count",
+            "min": 1,
+            "max": 10
+        },
+        "bathrooms": {
+            "type": "float",
+            "units": "count",
+            "min": 1.0,
+            "max": 8.0
+        },
+        "age_years": {
+            "type": "float",
+            "units": "years",
+            "min": 0.0,
+            "max": 150.0
+        },
+        "distance_to_city_km": {
+            "type": "float",
+            "units": "kilometers",
+            "min": 0.1,
+            "max": 100.0
+        },
+        "location": {
+            "type": "categorical",
+            "allowed": [
+                "Urban",
+                "Suburban",
+                "Rural"
+            ]
+        },
+        "property_type": {
+            "type": "categorical",
+            "allowed": [
+                "Single Family",
+                "Townhouse",
+                "Condo"
+            ]
+        }
+    }
+}

@@ -1,0 +1,36 @@
+{
+  "model_name": "Lightweight_Production_CNN",
+  "version": "v1.0.0",
+  "framework": "TensorFlow 2.21.0",
+  "artifact_file": "model_v1.0.0.keras",
+  "artifact_size_bytes": 128961,
+  "sha256_checksum": "cb351ac4225ce2b8c086ebf80754143df08359b069fde53a701185e616e90119",
+  "class_labels": [
+    "digit_0",
+    "digit_1",
+    "digit_2",
+    "digit_3",
+    "digit_4",
+    "digit_5",
+    "digit_6",
+    "digit_7",
+    "digit_8",
+    "digit_9"
+  ],
+  "input_tensor_shape": [
+    null,
+    8,
+    8,
+    1
+  ],
+  "preprocessing_config": {
+    "normalization_divisor": 16.0,
+    "target_spatial_dims": [
+      8,
+      8,
+      1
+    ],
+    "pixel_datatype": "float32"
+  },
+  "created_at": "2026-11-02 07:07:09 UTC"
+}

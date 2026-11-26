@@ -1,0 +1,9 @@
+step,column,action,records
+1,all_columns,Standardize column names to snake_case,10
+2,all_columns,Drop exact duplicate rows,30
+3,shipment_id,Deduplicate shipment_id keeping last,100
+4,client_name,"Strip, title-case, handle unknown",2400
+5,"origin_hub, dest_hub",Uppercase 3-letter IATA code,2400
+6,"weight_kg, declared_value","Clean currency, coerce, median impute",2400
+7,"dispatch_date, delivery_date","Parse mixed dates, resolve paradoxes",462
+8,"transit_days, value_per_kg",Engineer analytical features,2400

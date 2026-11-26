@@ -1,0 +1,47 @@
+name: MLOps Continuous Integration & Model Verification
+
+on:
+  push:
+    branches: [ main, staging ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out Repository Code
+        uses: actions/checkout@v4
+
+      - name: Set up Python Environment
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install Pinned Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r mlops_day75_project/requirements.txt
+          pip install pytest flake8
+
+      - name: Lint Source Code
+        run: |
+          # Stop the build if there are Python syntax errors or undefined names
+          flake8 mlops_day75_project/src --count --select=E9,F63,F7,F82 --show-source --statistics
+
+      - name: Run Automated Deployment Test Suite
+        run: |
+          pytest mlops_day75_project/tests/ -v
+
+      - name: Verify Model Artifact Integrity
+        run: |
+          python -c "
+          import joblib
+          from pathlib import Path
+          p = Path('mlops_day75_project/artifacts/house_price_pipeline.joblib')
+          assert p.exists(), 'Model artifact file missing!'
+          model = joblib.load(p)
+          assert hasattr(model, 'predict'), 'Artifact is not a valid predictor!'
+          print('Model integrity verified successfully.')
+          "

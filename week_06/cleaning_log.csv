@@ -1,0 +1,12 @@
+step,column,problem,action,reason,rows_affected
+1,all,Raw Ingestion,load_data,Initialize immutable baseline,15350
+2,columns,Formatting,standardize_column_names,Snake_case standards,17
+3,all,Exact Duplicates,drop_duplicates,Eliminate double writes,150
+4,customer_id,Business Key Clashes,keep='last',Retain latest customer profile,700
+5,"full_name, email","Whitespace, case, bad email syntax","strip, title, lower, regex",PII Hygiene,14500
+6,"gender, city",Inconsistent categories,Standardized taxonomy,Categorical consistency,14500
+7,"income, spending, purchases, age, satisfaction",Strings & out-of-bounds,Coercion & .loc bounding,Physical validity,14500
+8,"signup_date, last_purchase_date",Mixed formats & temporal paradoxes,to_datetime & paradox quarantine,Causal consistency,1039
+9,numeric_cols,Missing numeric data,Median imputation,Robust central tendency,14500
+10,engineered_features,Analytical preparation,Vectorized calculations,Feature enrichment,14500
+11,all,Validation,generate_quality_scorecard,Quality assurance,6

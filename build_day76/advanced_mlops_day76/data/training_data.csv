@@ -1,0 +1,1501 @@
+area_sqft,bedrooms,bathrooms,age_years,distance_to_city_km,location,property_type,price
+2326.7,4,4.0,11.1,5.98,Rural,Townhouse,475000.0
+1546.8,2,2.0,16.2,17.02,Suburban,Townhouse,353600.0
+2585.3,3,3.0,1.2,12.95,Urban,Single Family,744100.0
+2695.5,2,3.0,7.7,26.88,Suburban,Condo,397100.0
+1018.4,3,4.0,28.1,35.0,Urban,Single Family,378900.0
+1394.7,3,4.0,32.7,25.85,Urban,Townhouse,382100.0
+2224.1,2,2.0,32.4,7.91,Suburban,Single Family,486900.0
+1966.6,4,4.0,38.9,2.65,Urban,Single Family,643600.0
+2140.3,3,3.0,20.8,1.41,Rural,Single Family,443500.0
+1655.2,2,3.0,13.7,3.88,Rural,Condo,275400.0
+2660.1,2,2.0,0.8,6.2,Suburban,Condo,484500.0
+2601.1,3,4.0,10.3,32.92,Suburban,Condo,374100.0
+2188.3,3,3.0,15.6,5.49,Suburban,Single Family,563100.0
+2803.8,3,3.0,8.9,1.0,Urban,Single Family,826300.0
+2421.2,2,2.0,1.0,5.13,Urban,Townhouse,637300.0
+1651.6,4,4.0,7.9,5.71,Urban,Townhouse,577400.0
+2363.9,4,4.0,33.3,3.39,Urban,Single Family,759500.0
+1593.8,3,4.0,31.5,9.53,Urban,Condo,419200.0
+2659.5,3,4.0,46.8,6.36,Urban,Single Family,701500.0
+2121.0,4,3.0,39.9,1.0,Urban,Single Family,659900.0
+2042.8,5,4.0,28.4,7.85,Rural,Condo,346700.0
+1755.1,3,4.0,6.9,17.67,Urban,Single Family,576700.0
+2859.1,4,4.0,28.2,12.99,Urban,Single Family,770900.0
+2060.4,4,3.0,3.1,1.0,Suburban,Townhouse,494600.0
+1901.6,4,4.0,21.5,30.85,Suburban,Condo,384400.0
+1945.8,3,3.0,19.5,9.87,Suburban,Single Family,505800.0
+2458.7,2,2.0,21.4,7.96,Urban,Townhouse,544600.0
+2362.0,1,2.0,14.0,3.08,Suburban,Single Family,507600.0
+2389.4,3,3.0,34.3,21.49,Suburban,Single Family,524000.0
+2399.9,3,3.0,42.0,14.71,Suburban,Single Family,536700.0
+3392.2,3,4.0,38.4,1.0,Suburban,Single Family,695400.0
+1914.3,3,3.0,31.4,1.28,Suburban,Single Family,472100.0
+1852.9,3,3.0,26.9,1.0,Suburban,Single Family,525800.0
+1678.0,4,4.0,1.6,9.44,Urban,Townhouse,531900.0
+2507.3,2,2.0,36.1,50.0,Suburban,Townhouse,364400.0
+2804.8,2,2.0,27.2,30.9,Urban,Townhouse,569500.0
+2083.9,4,4.0,13.5,10.58,Urban,Condo,566900.0
+1662.7,4,3.0,16.4,45.39,Suburban,Single Family,419300.0
+1671.8,5,4.0,46.8,6.93,Urban,Single Family,609500.0
+2527.3,4,3.0,31.2,4.03,Urban,Single Family,778700.0
+2581.1,4,3.0,23.8,8.24,Suburban,Townhouse,481500.0
+2465.0,3,3.0,31.0,3.34,Suburban,Single Family,565500.0
+1764.0,3,4.0,20.7,4.25,Rural,Single Family,420900.0
+2284.7,2,2.0,23.5,8.99,Rural,Single Family,384900.0
+2217.7,3,3.0,14.5,11.99,Rural,Single Family,457200.0
+2276.8,4,3.0,22.0,21.33,Suburban,Condo,414700.0
+2655.4,3,3.0,34.3,6.82,Urban,Townhouse,612700.0
+2279.7,3,4.0,2.0,15.79,Suburban,Single Family,581900.0
+2543.8,2,2.0,39.8,1.0,Suburban,Townhouse,450800.0
+2189.2,2,2.0,14.1,3.03,Suburban,Townhouse,440700.0
+2317.7,2,2.0,34.1,2.27,Urban,Single Family,610300.0
+2516.1,2,2.0,32.1,11.01,Urban,Single Family,595400.0
+1304.8,4,4.0,32.6,1.59,Urban,Townhouse,498100.0
+1964.6,3,3.0,30.4,50.0,Urban,Single Family,471000.0
+1877.2,4,4.0,48.0,9.69,Urban,Single Family,612300.0
+1779.5,3,3.0,25.4,23.15,Rural,Single Family,313500.0
+1990.4,2,2.0,36.6,1.0,Urban,Townhouse,435000.0
+3017.1,2,3.0,35.3,11.7,Suburban,Condo,459200.0
+1647.8,4,3.0,11.8,17.75,Rural,Townhouse,396200.0
+2711.6,2,2.0,14.2,10.84,Suburban,Single Family,605800.0
+1173.9,4,3.0,21.2,9.09,Suburban,Single Family,406600.0
+1955.8,2,2.0,13.9,15.53,Suburban,Townhouse,406500.0
+2244.4,3,3.0,18.3,36.97,Urban,Condo,453000.0
+2490.0,4,4.0,19.5,11.24,Suburban,Condo,445600.0
+2562.5,2,2.0,30.2,22.8,Rural,Condo,328300.0
+2610.1,2,3.0,11.0,5.37,Suburban,Single Family,597600.0
+1947.7,5,4.0,40.2,6.76,Rural,Townhouse,370700.0
+1881.8,2,3.0,21.9,11.34,Rural,Condo,277200.0
+2647.6,3,3.0,35.3,2.17,Suburban,Townhouse,547700.0
+2039.0,3,4.0,4.1,2.14,Suburban,Townhouse,492100.0
+1410.1,2,2.0,23.5,50.0,Suburban,Single Family,228700.0
+1492.7,4,4.0,1.4,27.65,Suburban,Townhouse,417500.0
+1616.7,4,4.0,33.8,34.24,Suburban,Single Family,365600.0
+2438.4,3,3.0,17.2,23.85,Suburban,Single Family,535300.0
+2232.6,4,3.0,47.5,19.58,Rural,Condo,325400.0
+2550.5,2,2.0,16.2,29.28,Urban,Condo,469400.0
+1902.2,1,1.0,28.2,12.45,Suburban,Condo,319900.0
+2242.0,3,3.0,12.9,4.84,Urban,Single Family,696600.0
+2512.8,5,5.0,31.0,25.08,Suburban,Single Family,675300.0
+1970.6,1,1.0,23.4,13.09,Suburban,Single Family,387700.0
+2414.9,2,2.0,18.5,3.13,Suburban,Condo,427400.0
+1766.1,3,3.0,10.2,41.35,Suburban,Townhouse,348200.0
+1939.4,4,3.0,5.6,16.82,Suburban,Condo,433000.0
+1928.6,2,2.0,6.0,3.96,Urban,Single Family,589600.0
+1456.4,3,3.0,50.0,8.88,Urban,Townhouse,439800.0
+2432.4,3,3.0,20.6,12.34,Urban,Townhouse,573500.0
+1877.7,3,3.0,0.1,7.49,Rural,Single Family,452400.0
+2157.2,2,3.0,47.6,21.44,Urban,Condo,406200.0
+2428.8,2,3.0,1.0,11.05,Rural,Townhouse,391900.0
+2409.0,3,4.0,20.9,5.91,Urban,Single Family,727400.0
+2535.9,3,3.0,35.9,13.26,Suburban,Single Family,558100.0
+2092.9,4,3.0,45.7,26.4,Suburban,Condo,362100.0
+1904.5,3,4.0,35.6,1.01,Suburban,Townhouse,443300.0
+2103.8,3,3.0,23.2,2.64,Suburban,Townhouse,453400.0
+1171.3,5,4.0,48.7,15.06,Suburban,Townhouse,341000.0
+1310.7,3,3.0,2.0,19.93,Rural,Single Family,286700.0
+1382.8,3,4.0,49.3,5.75,Suburban,Townhouse,372000.0
+1571.6,4,4.0,42.5,3.15,Urban,Condo,403600.0
+2381.9,2,3.0,46.4,50.0,Urban,Single Family,457300.0
+1624.8,3,4.0,12.7,5.17,Suburban,Townhouse,454400.0
+1930.7,4,4.0,7.1,2.01,Suburban,Single Family,611900.0
+2903.6,2,3.0,33.2,12.97,Suburban,Single Family,541800.0
+1943.4,3,3.0,25.8,11.85,Suburban,Single Family,486600.0
+2577.8,2,3.0,26.2,1.79,Suburban,Condo,454800.0
+1608.5,2,2.0,46.2,11.62,Suburban,Single Family,361400.0
+2030.8,3,4.0,31.0,1.0,Suburban,Single Family,573800.0
+1599.0,2,2.0,15.6,11.9,Suburban,Townhouse,338200.0
+1953.4,4,4.0,20.0,4.0,Suburban,Single Family,518000.0
+2637.4,4,3.0,6.7,5.27,Rural,Townhouse,470400.0
+1148.2,4,4.0,9.6,4.65,Suburban,Condo,345900.0
+2402.0,2,3.0,7.2,9.11,Rural,Single Family,401900.0
+2287.9,2,2.0,40.5,17.82,Urban,Single Family,532400.0
+1805.4,2,2.0,35.2,10.5,Suburban,Condo,343600.0
+1311.3,2,2.0,26.5,3.53,Suburban,Single Family,343500.0
+2191.8,4,3.0,18.7,1.93,Suburban,Single Family,644400.0
+1842.9,3,3.0,33.4,18.72,Urban,Condo,383400.0
+2285.0,2,2.0,40.6,6.45,Suburban,Condo,369400.0
+2162.7,4,3.0,44.1,11.02,Suburban,Townhouse,419100.0
+3079.0,3,3.0,27.4,5.78,Rural,Townhouse,451900.0
+2011.2,1,1.0,41.0,3.32,Suburban,Condo,305000.0
+1556.4,2,3.0,25.6,2.21,Urban,Townhouse,413800.0
+2254.0,3,4.0,23.7,3.0,Suburban,Townhouse,572900.0
+2277.6,4,3.0,43.3,1.0,Suburban,Condo,416600.0
+2938.3,2,2.0,19.3,26.57,Urban,Townhouse,564700.0
+2634.4,4,3.0,19.8,2.08,Suburban,Single Family,672400.0
+2357.0,4,4.0,15.2,8.83,Suburban,Single Family,663800.0
+2998.7,4,4.0,25.9,4.93,Urban,Single Family,864300.0
+1460.5,2,3.0,27.2,18.24,Suburban,Single Family,346400.0
+1778.9,2,2.0,33.0,15.39,Suburban,Single Family,402600.0
+1612.6,4,4.0,21.5,1.0,Suburban,Single Family,478800.0
+1923.9,3,3.0,10.9,3.63,Suburban,Condo,430300.0
+1351.5,3,4.0,43.3,15.79,Urban,Single Family,417800.0
+2518.4,4,4.0,17.3,8.23,Rural,Single Family,481400.0
+2021.1,2,2.0,46.1,43.21,Suburban,Single Family,335100.0
+1296.9,4,4.0,10.4,38.09,Urban,Single Family,486700.0
+1561.0,4,4.0,28.0,13.36,Rural,Townhouse,314500.0
+2331.8,3,3.0,26.8,1.9,Urban,Single Family,713700.0
+2636.1,3,3.0,41.4,11.14,Suburban,Single Family,579500.0
+3308.1,4,3.0,6.9,13.29,Suburban,Condo,580100.0
+3840.0,3,4.0,45.5,19.13,Rural,Single Family,537300.0
+2390.4,3,3.0,26.6,27.03,Rural,Single Family,439700.0
+1576.1,4,3.0,29.3,1.12,Urban,Condo,421900.0
+913.4,3,4.0,25.5,44.62,Suburban,Townhouse,281800.0
+2305.3,2,2.0,1.8,1.93,Urban,Townhouse,631200.0
+1678.5,2,2.0,24.9,1.87,Suburban,Condo,343900.0
+1909.1,2,3.0,13.2,3.35,Suburban,Condo,409900.0
+1795.0,3,3.0,17.1,19.55,Urban,Single Family,476600.0
+2068.3,3,3.0,32.5,3.35,Urban,Townhouse,531000.0
+2768.3,3,3.0,24.9,16.42,Urban,Townhouse,643200.0
+2241.1,3,3.0,4.7,18.97,Urban,Single Family,676100.0
+2058.0,4,4.0,3.7,3.64,Urban,Condo,527800.0
+1549.3,4,4.0,9.3,10.27,Rural,Single Family,392500.0
+1178.7,2,2.0,9.5,6.49,Suburban,Condo,227400.0
+1867.9,3,3.0,30.4,36.54,Suburban,Townhouse,361600.0
+2118.8,3,4.0,8.9,7.84,Rural,Single Family,403500.0
+3175.4,3,4.0,44.1,1.0,Suburban,Single Family,708800.0
+2225.6,2,3.0,10.5,8.78,Suburban,Condo,440600.0
+2720.0,4,3.0,4.6,10.83,Rural,Townhouse,440000.0
+1860.4,5,5.0,43.8,5.29,Suburban,Single Family,567200.0
+1462.7,3,3.0,14.8,32.37,Suburban,Single Family,379900.0
+1590.2,4,4.0,21.3,21.77,Rural,Townhouse,322200.0
+1729.4,5,4.0,48.0,5.99,Suburban,Single Family,478800.0
+3384.5,3,4.0,47.2,4.14,Suburban,Townhouse,621700.0
+1673.6,3,3.0,35.7,3.88,Rural,Townhouse,269100.0
+2636.3,3,4.0,3.4,2.72,Suburban,Single Family,627700.0
+1626.3,5,4.0,29.7,28.13,Rural,Townhouse,312700.0
+2690.3,2,3.0,49.5,5.35,Urban,Single Family,644600.0
+2373.3,3,3.0,47.3,1.28,Urban,Condo,498900.0
+2059.2,4,3.0,5.3,15.51,Suburban,Condo,410500.0
+2126.4,2,2.0,19.8,1.12,Urban,Single Family,650100.0
+1770.2,4,4.0,15.8,33.24,Rural,Single Family,371500.0
+2408.7,3,3.0,6.5,1.0,Urban,Single Family,741000.0
+1886.1,5,4.0,34.7,6.17,Suburban,Condo,426700.0
+1439.1,4,4.0,13.7,7.51,Urban,Single Family,614100.0
+1408.8,3,3.0,17.2,10.86,Rural,Townhouse,306100.0
+2250.1,4,3.0,4.5,1.08,Suburban,Condo,488000.0
+3065.9,3,3.0,24.9,17.95,Urban,Single Family,772600.0
+2242.8,3,4.0,7.9,5.0,Urban,Townhouse,579000.0
+2081.2,3,4.0,21.6,14.42,Suburban,Single Family,486600.0
+2315.8,4,4.0,7.2,6.12,Rural,Townhouse,429800.0
+2907.5,1,1.0,47.7,9.51,Rural,Single Family,387500.0
+2277.2,2,2.0,7.2,26.06,Urban,Condo,456000.0
+1911.7,3,3.0,26.1,1.0,Suburban,Single Family,513100.0
+2791.6,3,4.0,9.8,1.0,Urban,Single Family,831900.0
+2398.7,3,3.0,3.8,23.39,Suburban,Condo,399800.0
+3040.7,2,2.0,10.1,39.61,Suburban,Condo,422900.0
+2256.3,3,4.0,2.7,25.64,Urban,Townhouse,545200.0
+1439.8,4,3.0,7.0,28.19,Suburban,Townhouse,384900.0
+1356.5,1,1.0,24.7,4.58,Rural,Single Family,216300.0
+3107.5,3,4.0,32.6,43.01,Urban,Townhouse,609400.0
+3149.7,4,4.0,4.4,10.71,Urban,Single Family,854200.0
+2045.9,2,3.0,22.1,2.32,Urban,Single Family,597800.0
+1927.8,3,3.0,29.1,1.51,Urban,Condo,484500.0
+2997.6,2,3.0,11.7,3.5,Urban,Townhouse,689300.0
+1507.9,4,4.0,18.6,14.85,Suburban,Single Family,437800.0
+1631.1,3,3.0,3.6,34.27,Urban,Single Family,488200.0
+2523.1,4,3.0,11.0,5.45,Suburban,Condo,453500.0
+1921.1,2,3.0,23.3,14.48,Rural,Single Family,316800.0
+2147.0,3,3.0,49.5,7.01,Rural,Single Family,384900.0
+2055.2,4,4.0,49.8,1.0,Suburban,Single Family,550900.0
+2345.8,2,2.0,49.0,2.44,Urban,Single Family,587600.0
+2966.3,2,2.0,21.2,1.64,Urban,Single Family,757200.0
+2202.5,1,2.0,4.0,11.18,Urban,Condo,450200.0
+2523.5,5,4.0,16.2,1.0,Rural,Single Family,531000.0
+960.9,3,3.0,11.9,5.84,Rural,Single Family,278200.0
+2121.7,3,4.0,0.7,38.31,Suburban,Townhouse,431600.0
+1660.9,3,3.0,4.8,1.68,Urban,Townhouse,498700.0
+1443.1,3,3.0,22.7,2.73,Suburban,Townhouse,368600.0
+1640.7,3,3.0,17.0,3.41,Urban,Townhouse,502700.0
+1956.2,3,4.0,9.0,12.11,Rural,Townhouse,363800.0
+2681.2,3,3.0,35.8,13.54,Urban,Townhouse,665700.0
+1380.7,2,2.0,17.9,2.64,Suburban,Townhouse,316500.0
+2167.8,4,3.0,42.6,5.71,Suburban,Townhouse,460500.0
+1869.2,4,4.0,12.0,5.4,Urban,Townhouse,551200.0
+1959.9,3,3.0,26.9,2.15,Suburban,Single Family,505700.0
+2731.6,3,4.0,9.2,2.4,Rural,Townhouse,450600.0
+2462.1,2,2.0,24.8,27.56,Urban,Townhouse,513900.0
+2925.7,5,5.0,7.6,1.31,Suburban,Single Family,769700.0
+2060.4,4,3.0,8.1,5.62,Suburban,Condo,438000.0
+1746.4,4,3.0,30.6,1.38,Urban,Single Family,591500.0
+2020.2,3,3.0,13.2,8.71,Urban,Single Family,597600.0
+2290.6,2,2.0,8.6,13.98,Urban,Condo,455200.0
+2252.4,2,2.0,46.5,7.17,Urban,Single Family,542200.0
+1521.1,2,2.0,2.2,3.89,Suburban,Single Family,447000.0
+2202.5,2,2.0,28.3,12.8,Rural,Single Family,382800.0
+2282.4,2,2.0,27.4,3.5,Suburban,Condo,385100.0
+3610.1,5,5.0,12.5,21.57,Rural,Single Family,630900.0
+3238.6,2,2.0,22.6,3.73,Suburban,Townhouse,528000.0
+1655.1,2,2.0,4.4,3.08,Suburban,Townhouse,415300.0
+1983.3,4,3.0,36.1,32.08,Suburban,Townhouse,373000.0
+1301.2,3,3.0,11.1,33.62,Urban,Condo,350700.0
+1807.4,4,3.0,9.7,3.69,Urban,Condo,527800.0
+2333.1,3,3.0,15.7,31.37,Suburban,Single Family,505700.0
+2849.4,4,3.0,45.1,33.14,Suburban,Condo,398600.0
+1727.1,3,4.0,39.8,4.17,Suburban,Single Family,474000.0
+1770.6,3,3.0,47.3,24.86,Urban,Single Family,475100.0
+904.6,3,4.0,32.6,50.0,Rural,Single Family,186200.0
+2055.7,3,4.0,33.1,1.0,Urban,Townhouse,546900.0
+1533.8,3,3.0,24.0,20.59,Rural,Single Family,334000.0
+1842.9,3,3.0,45.3,1.0,Rural,Townhouse,330600.0
+1641.4,2,3.0,25.5,27.43,Rural,Single Family,288100.0
+2095.3,4,4.0,17.8,2.03,Suburban,Single Family,556800.0
+1130.5,2,2.0,32.0,20.28,Urban,Single Family,360800.0
+1299.1,2,3.0,27.3,2.89,Suburban,Condo,282200.0
+3385.0,2,3.0,6.2,4.84,Suburban,Single Family,727000.0
+1403.3,4,3.0,19.6,4.43,Suburban,Single Family,471400.0
+1513.9,3,3.0,15.7,5.17,Urban,Single Family,505900.0
+3215.4,3,4.0,42.3,25.24,Urban,Single Family,747400.0
+3834.9,4,3.0,18.9,6.06,Urban,Townhouse,852100.0
+1470.5,2,2.0,41.1,7.51,Suburban,Single Family,375600.0
+1936.4,4,3.0,22.1,1.0,Suburban,Single Family,551300.0
+2348.1,3,4.0,37.7,7.51,Rural,Condo,285800.0
+3152.6,2,2.0,6.8,3.48,Suburban,Single Family,701400.0
+1577.6,3,3.0,46.2,4.82,Suburban,Single Family,429500.0
+2007.7,4,3.0,24.0,14.85,Urban,Townhouse,507900.0
+2600.9,2,2.0,13.0,4.15,Suburban,Townhouse,485000.0
+2402.2,3,3.0,12.1,5.4,Urban,Townhouse,621800.0
+1931.8,2,2.0,13.3,12.45,Urban,Single Family,565800.0
+2072.4,3,4.0,18.3,4.86,Urban,Single Family,654300.0
+1352.6,3,3.0,35.9,13.84,Urban,Single Family,474200.0
+2011.9,3,3.0,47.5,2.39,Urban,Single Family,535200.0
+1995.5,3,4.0,33.5,1.01,Suburban,Single Family,507100.0
+2284.7,2,2.0,27.4,3.58,Urban,Condo,415700.0
+1827.9,3,4.0,22.4,10.03,Urban,Townhouse,499900.0
+2423.5,3,3.0,41.4,3.04,Urban,Single Family,694900.0
+2737.4,3,4.0,42.5,50.0,Suburban,Single Family,541300.0
+2240.1,2,2.0,14.7,13.01,Suburban,Townhouse,441800.0
+2354.0,3,4.0,47.7,5.18,Urban,Single Family,636200.0
+2180.8,3,3.0,19.8,50.0,Urban,Single Family,508800.0
+2150.0,2,3.0,40.0,5.62,Rural,Single Family,389800.0
+1731.5,2,2.0,48.3,1.0,Suburban,Townhouse,312200.0
+2333.6,3,3.0,35.2,7.86,Suburban,Townhouse,454600.0
+2093.6,3,3.0,8.1,15.05,Suburban,Single Family,567200.0
+3364.0,2,3.0,29.3,4.09,Rural,Single Family,506300.0
+3062.5,4,4.0,5.9,1.33,Rural,Townhouse,496100.0
+2373.8,3,3.0,39.5,35.02,Suburban,Townhouse,404300.0
+1707.4,4,4.0,14.1,6.58,Suburban,Townhouse,472500.0
+1504.8,3,3.0,34.8,15.93,Urban,Single Family,460900.0
+2840.9,3,3.0,45.5,22.62,Suburban,Townhouse,483300.0
+2302.4,3,3.0,9.1,10.3,Suburban,Condo,453300.0
+2428.5,4,4.0,19.6,9.26,Urban,Townhouse,690500.0
+1138.1,3,4.0,32.4,8.22,Rural,Single Family,303700.0
+2687.9,3,4.0,21.0,34.66,Rural,Townhouse,381500.0
+2413.6,3,3.0,8.7,4.7,Urban,Single Family,756600.0
+1506.0,3,4.0,1.5,17.25,Rural,Single Family,358000.0
+1876.5,2,2.0,20.3,9.76,Urban,Single Family,502300.0
+2303.0,3,4.0,32.5,1.42,Suburban,Condo,447200.0
+2180.4,3,3.0,28.7,14.83,Rural,Single Family,423800.0
+1980.5,4,3.0,7.8,22.07,Urban,Condo,485900.0
+2090.0,3,3.0,22.5,5.69,Suburban,Single Family,529500.0
+2003.9,3,4.0,18.5,12.09,Suburban,Single Family,495400.0
+2238.5,5,4.0,13.7,6.96,Urban,Single Family,756100.0
+3003.5,3,4.0,36.5,1.0,Suburban,Townhouse,612600.0
+661.3,2,3.0,15.5,5.76,Urban,Single Family,345400.0
+2012.6,2,2.0,27.0,6.57,Suburban,Single Family,458900.0
+2252.4,2,3.0,46.2,50.0,Urban,Single Family,431700.0
+2321.7,1,1.0,27.0,12.58,Urban,Single Family,515300.0
+1934.3,3,3.0,30.9,2.6,Suburban,Single Family,509100.0
+1131.1,4,4.0,3.7,7.02,Urban,Single Family,570800.0
+2340.2,3,3.0,8.9,1.55,Suburban,Single Family,612700.0
+3151.9,1,1.0,5.0,25.98,Suburban,Condo,411300.0
+1260.4,3,3.0,38.2,26.36,Suburban,Single Family,291800.0
+2651.0,2,2.0,41.8,19.21,Urban,Single Family,597000.0
+1959.5,4,3.0,9.3,4.29,Rural,Single Family,429500.0
+2114.4,2,2.0,11.0,1.0,Suburban,Single Family,566200.0
+1539.3,3,3.0,16.2,5.26,Urban,Townhouse,527200.0
+1956.0,3,3.0,29.6,27.41,Suburban,Single Family,490400.0
+2904.0,3,4.0,31.1,23.83,Suburban,Single Family,582600.0
+2487.9,3,3.0,34.3,1.93,Suburban,Townhouse,516200.0
+3154.7,4,4.0,45.3,12.4,Suburban,Single Family,692600.0
+2832.9,2,3.0,14.8,6.96,Suburban,Condo,494500.0
+2404.7,4,4.0,32.9,12.68,Rural,Condo,341600.0
+3161.5,3,3.0,28.0,13.14,Suburban,Single Family,685800.0
+2404.6,4,4.0,15.3,1.17,Rural,Single Family,505400.0
+2630.2,4,4.0,45.4,5.93,Suburban,Single Family,617100.0
+1978.0,5,4.0,4.8,2.73,Rural,Single Family,452000.0
+2188.6,2,2.0,35.6,8.93,Rural,Single Family,381300.0
+1745.5,2,2.0,36.4,1.89,Urban,Townhouse,431300.0
+2724.0,2,2.0,45.8,4.36,Urban,Single Family,652900.0
+1466.6,2,3.0,25.9,5.44,Suburban,Single Family,418000.0
+2603.8,3,3.0,16.1,6.49,Suburban,Single Family,618500.0
+2039.4,5,5.0,41.4,19.36,Suburban,Condo,417500.0
+2829.3,5,4.0,38.5,1.0,Suburban,Condo,549100.0
+2585.5,3,4.0,25.0,26.92,Rural,Single Family,434300.0
+3206.0,3,4.0,38.4,8.75,Suburban,Townhouse,552400.0
+2573.8,4,4.0,13.4,11.44,Suburban,Single Family,661000.0
+1238.2,4,4.0,29.5,1.62,Urban,Townhouse,451500.0
+2111.2,2,2.0,43.3,10.92,Suburban,Townhouse,349700.0
+1470.2,3,3.0,15.9,6.05,Urban,Condo,389200.0
+1849.4,4,4.0,24.2,1.75,Suburban,Single Family,557800.0
+3026.5,3,4.0,47.6,11.65,Suburban,Single Family,623700.0
+2519.8,3,3.0,39.9,1.8,Suburban,Condo,387300.0
+1744.6,5,4.0,44.4,1.9,Suburban,Single Family,516400.0
+1562.0,5,4.0,19.3,44.0,Suburban,Single Family,459800.0
+2169.0,4,3.0,49.8,8.68,Urban,Townhouse,520000.0
+1444.4,4,3.0,7.6,19.69,Urban,Townhouse,466200.0
+1760.7,2,2.0,25.9,1.0,Rural,Townhouse,327600.0
+2331.0,3,3.0,24.0,6.13,Rural,Townhouse,401000.0
+2820.1,3,4.0,39.9,1.45,Urban,Townhouse,684200.0
+2503.1,3,3.0,45.4,2.43,Urban,Single Family,599300.0
+821.1,3,3.0,36.6,17.55,Suburban,Townhouse,298000.0
+2326.5,3,3.0,31.3,5.74,Suburban,Townhouse,493600.0
+2191.8,3,3.0,21.4,50.0,Suburban,Condo,388600.0
+2390.1,3,4.0,25.5,1.1,Urban,Single Family,698000.0
+3087.4,3,4.0,25.5,6.32,Suburban,Single Family,645300.0
+953.3,3,4.0,1.0,3.73,Urban,Townhouse,448700.0
+1807.2,2,3.0,25.2,3.35,Urban,Single Family,550200.0
+2492.7,2,2.0,42.8,2.94,Urban,Single Family,628900.0
+1232.7,4,4.0,35.5,10.98,Suburban,Condo,346300.0
+3006.1,3,3.0,39.8,2.98,Suburban,Single Family,637200.0
+2363.6,2,3.0,19.5,12.57,Urban,Single Family,628100.0
+2641.0,4,4.0,26.4,5.99,Suburban,Single Family,661200.0
+1818.9,3,3.0,1.7,11.73,Suburban,Single Family,507500.0
+2622.0,1,2.0,19.1,2.47,Suburban,Townhouse,470900.0
+2769.7,3,3.0,23.7,28.96,Rural,Single Family,466000.0
+2285.1,2,2.0,12.8,19.25,Urban,Single Family,619200.0
+2286.0,3,4.0,1.6,9.83,Rural,Single Family,499200.0
+2306.8,2,2.0,34.5,20.98,Suburban,Single Family,451200.0
+1649.3,2,2.0,21.8,9.1,Suburban,Single Family,364000.0
+2064.4,2,2.0,20.8,1.0,Suburban,Single Family,494200.0
+2061.5,3,4.0,12.5,8.64,Urban,Single Family,646100.0
+2372.4,1,1.0,26.9,5.97,Urban,Single Family,558700.0
+2729.9,4,4.0,21.9,5.6,Rural,Single Family,507300.0
+1536.0,2,3.0,23.7,14.7,Suburban,Single Family,401000.0
+2077.5,3,3.0,29.0,1.95,Suburban,Single Family,503700.0
+3009.2,3,4.0,0.3,31.26,Suburban,Single Family,623600.0
+1718.7,3,3.0,45.4,14.5,Urban,Single Family,524000.0
+1673.1,2,3.0,3.6,8.09,Urban,Single Family,540800.0
+2267.3,4,3.0,22.5,4.91,Suburban,Single Family,584600.0
+2639.7,4,3.0,10.4,26.95,Suburban,Townhouse,544900.0
+2156.6,1,2.0,26.2,4.22,Suburban,Single Family,489500.0
+2920.8,2,3.0,14.0,50.0,Suburban,Townhouse,473000.0
+2646.9,4,4.0,43.0,10.89,Suburban,Townhouse,535400.0
+2638.3,3,4.0,19.8,33.69,Rural,Single Family,455400.0
+2471.4,2,2.0,31.9,3.89,Urban,Single Family,662300.0
+3500.0,2,2.0,12.4,35.06,Suburban,Single Family,636800.0
+2031.0,3,3.0,1.0,22.34,Suburban,Single Family,472800.0
+988.0,3,3.0,20.2,1.91,Urban,Single Family,450300.0
+3080.5,3,3.0,26.8,20.3,Urban,Single Family,762700.0
+1884.5,5,4.0,23.0,12.64,Urban,Condo,490100.0
+2212.6,3,3.0,48.1,1.0,Urban,Single Family,654300.0
+2909.5,3,3.0,35.3,30.87,Suburban,Townhouse,484900.0
+1220.7,3,3.0,49.8,2.44,Urban,Townhouse,383900.0
+1424.0,3,3.0,14.8,1.0,Suburban,Single Family,489900.0
+1221.3,2,2.0,39.5,1.0,Urban,Condo,309800.0
+1689.4,1,2.0,27.8,1.61,Urban,Condo,373300.0
+2405.0,3,3.0,30.6,20.67,Urban,Single Family,643900.0
+2454.0,3,3.0,49.3,11.2,Urban,Single Family,586300.0
+2310.2,1,2.0,32.7,11.1,Rural,Single Family,352200.0
+1330.6,3,3.0,44.9,1.0,Urban,Single Family,492400.0
+810.1,3,3.0,36.3,8.09,Urban,Single Family,381300.0
+2181.5,3,3.0,6.4,17.03,Urban,Single Family,681600.0
+1876.4,4,4.0,35.0,6.28,Suburban,Single Family,486100.0
+2416.4,4,4.0,24.2,3.05,Suburban,Townhouse,505800.0
+2557.1,3,3.0,45.9,5.5,Suburban,Single Family,576400.0
+2230.2,2,2.0,40.3,15.26,Suburban,Single Family,470200.0
+2590.9,3,3.0,5.2,1.0,Suburban,Single Family,641400.0
+2282.9,3,3.0,6.7,1.63,Suburban,Townhouse,529400.0
+2457.4,2,3.0,3.5,2.24,Rural,Townhouse,426200.0
+1741.3,1,1.0,24.7,1.23,Suburban,Single Family,378900.0
+2045.8,2,2.0,4.0,13.88,Urban,Townhouse,490600.0
+2264.1,3,4.0,36.2,1.0,Suburban,Single Family,570200.0
+2625.9,3,4.0,27.6,6.33,Rural,Townhouse,441500.0
+1921.6,2,2.0,41.8,8.31,Suburban,Townhouse,338300.0
+2452.3,4,4.0,14.0,8.92,Rural,Single Family,491700.0
+1995.8,4,4.0,26.0,2.05,Rural,Townhouse,379800.0
+2081.8,2,3.0,5.9,13.3,Urban,Condo,478500.0
+2631.1,4,3.0,44.2,33.44,Suburban,Townhouse,454200.0
+994.0,1,1.0,8.8,18.65,Suburban,Single Family,260400.0
+1398.0,4,3.0,5.1,43.05,Suburban,Townhouse,369000.0
+1290.3,5,5.0,10.3,38.98,Suburban,Single Family,429700.0
+796.5,1,2.0,40.3,1.32,Rural,Townhouse,167400.0
+1756.6,4,3.0,5.3,6.5,Suburban,Condo,373300.0
+2584.7,5,4.0,30.7,27.31,Suburban,Single Family,584700.0
+1984.8,4,3.0,37.3,1.0,Urban,Single Family,641900.0
+2264.7,5,5.0,37.6,3.26,Suburban,Single Family,636200.0
+2781.7,3,3.0,9.5,3.07,Rural,Single Family,529900.0
+2920.1,2,3.0,3.1,1.0,Suburban,Single Family,684400.0
+2109.9,4,3.0,22.4,16.01,Urban,Single Family,684400.0
+2935.1,3,3.0,10.1,15.57,Rural,Townhouse,421900.0
+2203.4,3,3.0,35.0,19.03,Rural,Single Family,344400.0
+1664.3,3,4.0,17.8,7.75,Suburban,Single Family,469300.0
+1805.2,3,3.0,22.5,7.33,Urban,Townhouse,487200.0
+1291.3,2,2.0,5.7,33.48,Suburban,Single Family,304400.0
+1634.9,3,3.0,28.4,1.0,Urban,Single Family,560800.0
+1942.4,2,2.0,9.3,10.18,Urban,Townhouse,523000.0
+2616.1,3,4.0,33.9,9.19,Suburban,Condo,494600.0
+3148.0,4,4.0,3.6,37.25,Rural,Townhouse,472400.0
+1348.3,3,4.0,48.8,34.01,Suburban,Single Family,376800.0
+2377.8,3,3.0,34.2,4.32,Rural,Single Family,425700.0
+1546.5,3,3.0,9.1,40.34,Rural,Condo,191400.0
+2425.3,5,5.0,0.7,8.16,Urban,Townhouse,753000.0
+2074.0,3,3.0,16.7,15.63,Urban,Townhouse,487300.0
+1088.1,3,3.0,7.6,32.03,Suburban,Townhouse,282100.0
+2688.4,2,3.0,10.9,11.36,Suburban,Single Family,609500.0
+1799.1,2,2.0,43.6,12.96,Suburban,Single Family,385800.0
+1840.3,3,3.0,30.2,37.14,Suburban,Townhouse,342600.0
+1529.5,4,4.0,8.8,8.98,Suburban,Condo,364300.0
+1770.5,3,3.0,27.8,19.51,Suburban,Single Family,440100.0
+2398.2,2,2.0,12.8,23.24,Suburban,Townhouse,459100.0
+2040.2,4,3.0,48.8,2.57,Urban,Single Family,610500.0
+2340.6,3,3.0,1.6,3.22,Urban,Condo,536400.0
+2359.9,4,3.0,36.6,7.75,Urban,Single Family,643300.0
+2916.0,2,3.0,38.6,13.78,Rural,Townhouse,370700.0
+1951.2,3,3.0,3.4,20.43,Rural,Single Family,404900.0
+1293.4,4,3.0,8.6,1.0,Suburban,Townhouse,426100.0
+2769.0,2,2.0,19.2,22.18,Urban,Townhouse,544700.0
+1957.7,3,3.0,43.4,21.03,Suburban,Single Family,382600.0
+2796.5,5,5.0,26.8,16.49,Urban,Condo,636900.0
+2372.4,2,2.0,32.8,2.82,Suburban,Condo,373200.0
+2073.9,2,2.0,39.2,25.82,Urban,Condo,381800.0
+2352.3,3,3.0,41.4,1.0,Rural,Single Family,410300.0
+3281.6,3,3.0,23.8,1.0,Urban,Townhouse,713200.0
+3354.6,2,2.0,25.4,4.42,Suburban,Townhouse,581500.0
+2190.2,3,4.0,35.9,1.43,Rural,Townhouse,433200.0
+2242.9,4,4.0,13.2,1.0,Suburban,Single Family,646300.0
+2774.2,2,2.0,42.7,11.9,Urban,Townhouse,553600.0
+1659.5,3,4.0,1.0,24.03,Rural,Single Family,383500.0
+2343.2,4,3.0,9.8,22.44,Suburban,Single Family,529000.0
+2135.0,3,3.0,40.0,14.58,Suburban,Single Family,457100.0
+2332.1,4,4.0,17.0,2.59,Suburban,Single Family,569900.0
+1666.6,3,4.0,7.5,2.24,Rural,Single Family,453500.0
+1228.1,5,4.0,9.3,40.55,Suburban,Single Family,447500.0
+947.7,3,3.0,26.5,1.93,Suburban,Townhouse,333000.0
+1501.9,2,2.0,42.3,50.0,Suburban,Single Family,253100.0
+1884.0,4,4.0,3.5,32.89,Urban,Single Family,569200.0
+1979.9,3,4.0,1.5,7.59,Suburban,Townhouse,489000.0
+3273.6,2,3.0,23.3,7.59,Urban,Condo,652200.0
+2791.5,2,2.0,47.8,3.14,Suburban,Condo,422800.0
+1592.0,3,4.0,14.0,8.11,Suburban,Condo,361300.0
+2351.7,1,2.0,48.0,1.32,Urban,Condo,381300.0
+1913.9,2,3.0,44.4,8.43,Suburban,Townhouse,412100.0
+1985.1,2,2.0,14.2,25.84,Suburban,Condo,328900.0
+2257.5,3,3.0,40.8,7.79,Urban,Condo,429800.0
+2509.1,3,3.0,34.3,1.84,Urban,Single Family,669700.0
+1953.2,3,3.0,25.6,5.18,Rural,Condo,273100.0
+2767.0,2,2.0,21.1,15.47,Rural,Townhouse,376400.0
+1487.7,1,1.0,40.8,3.92,Suburban,Townhouse,289300.0
+2153.7,3,4.0,39.7,7.27,Urban,Condo,468200.0
+3656.7,3,3.0,37.8,3.25,Urban,Single Family,893400.0
+2279.4,3,3.0,49.9,5.75,Urban,Single Family,609900.0
+2981.3,2,2.0,23.9,2.3,Suburban,Townhouse,564200.0
+2203.1,1,2.0,40.3,32.52,Rural,Townhouse,245600.0
+2486.9,2,2.0,43.1,11.03,Suburban,Condo,449800.0
+2117.1,3,3.0,10.6,7.51,Urban,Condo,489100.0
+2051.2,3,3.0,2.1,46.82,Rural,Townhouse,285800.0
+1697.9,4,3.0,20.2,24.67,Suburban,Condo,323500.0
+2399.6,3,3.0,42.8,1.46,Urban,Single Family,651700.0
+1656.1,3,3.0,14.5,20.17,Suburban,Condo,299700.0
+2536.0,3,3.0,35.0,13.62,Urban,Single Family,664800.0
+2779.5,1,2.0,0.4,21.3,Rural,Townhouse,331900.0
+2362.6,3,3.0,17.8,4.98,Suburban,Single Family,584700.0
+1984.0,3,3.0,30.8,7.6,Suburban,Townhouse,399900.0
+2413.3,3,3.0,6.5,20.58,Suburban,Single Family,557200.0
+1971.0,2,2.0,44.8,18.36,Rural,Single Family,324000.0
+2692.6,4,4.0,7.8,9.97,Suburban,Townhouse,644900.0
+1087.8,4,3.0,45.5,18.83,Suburban,Townhouse,269100.0
+1955.3,1,1.0,10.8,1.16,Urban,Single Family,536200.0
+995.3,3,3.0,49.7,13.35,Rural,Townhouse,191700.0
+1282.9,4,4.0,30.2,1.0,Suburban,Single Family,440900.0
+2941.0,2,2.0,4.2,1.0,Urban,Single Family,758700.0
+2669.2,4,4.0,3.3,1.0,Rural,Single Family,571400.0
+1732.7,3,3.0,3.7,32.82,Urban,Townhouse,445600.0
+1278.5,4,4.0,29.5,22.05,Urban,Townhouse,474700.0
+600.0,5,5.0,40.5,12.52,Suburban,Townhouse,324500.0
+1834.8,1,2.0,20.1,9.25,Urban,Condo,357500.0
+3553.8,3,3.0,22.2,1.83,Suburban,Townhouse,644400.0
+2402.2,3,3.0,29.5,1.56,Urban,Townhouse,576100.0
+1825.4,2,2.0,26.7,14.4,Urban,Condo,399800.0
+2419.7,3,3.0,34.4,20.68,Urban,Single Family,577600.0
+1244.6,5,4.0,23.6,19.85,Urban,Single Family,495300.0
+1977.6,1,2.0,35.7,42.03,Rural,Single Family,239600.0
+2207.7,3,3.0,49.9,7.66,Suburban,Townhouse,447200.0
+2100.1,4,4.0,17.5,1.98,Suburban,Single Family,627400.0
+2608.7,3,4.0,0.6,1.57,Suburban,Single Family,708700.0
+2349.9,3,3.0,6.3,2.34,Suburban,Condo,476600.0
+2537.6,5,5.0,27.7,39.83,Urban,Condo,533300.0
+1750.7,3,3.0,17.2,1.36,Urban,Single Family,619400.0
+2670.7,2,2.0,47.0,9.54,Suburban,Single Family,488100.0
+3094.8,2,2.0,31.4,35.49,Suburban,Single Family,490100.0
+1587.3,4,3.0,26.0,7.65,Suburban,Single Family,484800.0
+1635.1,2,3.0,39.9,1.54,Rural,Condo,228200.0
+2924.8,3,3.0,12.9,14.26,Rural,Townhouse,436400.0
+2039.0,2,2.0,41.0,1.99,Urban,Single Family,545900.0
+2964.2,3,3.0,0.2,25.54,Urban,Single Family,771100.0
+1893.3,4,3.0,31.0,1.0,Urban,Single Family,649600.0
+2993.9,3,4.0,46.7,8.72,Suburban,Single Family,650700.0
+2226.3,5,5.0,39.4,16.28,Rural,Single Family,461800.0
+2299.8,2,2.0,42.7,2.02,Rural,Townhouse,322300.0
+3057.5,3,4.0,19.8,1.0,Urban,Single Family,844800.0
+1940.2,4,4.0,41.2,8.2,Rural,Condo,294700.0
+1604.1,3,3.0,27.5,5.85,Suburban,Single Family,448700.0
+1889.8,2,3.0,30.9,3.5,Rural,Townhouse,381400.0
+2412.4,4,3.0,2.9,13.27,Suburban,Single Family,621700.0
+1241.9,3,3.0,10.1,15.04,Urban,Single Family,496400.0
+2519.7,3,3.0,27.5,32.27,Urban,Condo,451100.0
+1837.5,5,4.0,2.9,49.76,Rural,Townhouse,353400.0
+2815.7,2,2.0,37.1,7.56,Suburban,Single Family,577100.0
+761.3,3,3.0,42.0,1.0,Suburban,Single Family,339300.0
+1693.8,1,1.0,46.0,3.06,Suburban,Townhouse,309100.0
+1171.8,3,3.0,5.1,1.0,Suburban,Condo,364600.0
+1670.8,2,3.0,47.0,6.51,Rural,Townhouse,303300.0
+2293.6,3,4.0,3.4,1.2,Urban,Single Family,753000.0
+2046.0,2,3.0,23.7,31.76,Urban,Single Family,507800.0
+2003.0,3,3.0,42.0,1.0,Suburban,Single Family,519300.0
+2057.7,2,2.0,3.5,18.48,Suburban,Single Family,459000.0
+2268.0,3,4.0,0.9,3.04,Urban,Townhouse,627300.0
+1565.0,3,3.0,1.2,5.21,Urban,Townhouse,511800.0
+2560.0,3,3.0,25.6,19.41,Urban,Single Family,621300.0
+2534.3,3,3.0,40.6,1.0,Urban,Townhouse,616100.0
+2373.3,3,3.0,6.4,2.11,Urban,Townhouse,608300.0
+2472.8,4,3.0,6.2,7.52,Urban,Townhouse,646500.0
+2321.9,3,3.0,28.4,11.65,Suburban,Single Family,533600.0
+3330.3,2,3.0,11.7,7.66,Rural,Single Family,545200.0
+2099.5,4,4.0,36.5,8.78,Rural,Single Family,418500.0
+1971.9,3,3.0,47.5,14.24,Suburban,Single Family,446900.0
+1713.0,1,1.0,38.3,1.0,Urban,Single Family,440500.0
+1551.3,3,3.0,43.9,4.8,Rural,Single Family,317300.0
+1428.2,2,3.0,26.0,7.26,Suburban,Single Family,383400.0
+1634.5,2,2.0,41.6,13.62,Suburban,Single Family,392500.0
+2109.0,3,3.0,9.1,7.24,Urban,Condo,454100.0
+2343.9,2,2.0,3.4,6.05,Urban,Townhouse,569200.0
+2179.7,4,4.0,32.8,3.96,Suburban,Single Family,565900.0
+1706.0,4,4.0,2.6,9.08,Suburban,Condo,430100.0
+2672.1,3,4.0,44.6,2.37,Urban,Single Family,685900.0
+2578.9,3,4.0,34.6,1.0,Rural,Single Family,467000.0
+2057.4,3,3.0,47.6,26.56,Suburban,Condo,324900.0
+1771.3,5,5.0,15.7,11.54,Suburban,Single Family,600300.0
+2468.1,3,3.0,24.3,1.21,Urban,Single Family,715700.0
+2259.0,2,2.0,37.1,1.0,Suburban,Single Family,468600.0
+1310.1,3,3.0,12.1,12.1,Suburban,Single Family,410200.0
+2110.6,3,4.0,27.1,18.81,Urban,Townhouse,551700.0
+2302.0,2,3.0,33.0,8.8,Suburban,Single Family,481300.0
+1628.2,3,3.0,48.9,1.0,Suburban,Single Family,430400.0
+2260.1,1,1.0,37.2,2.43,Rural,Single Family,349100.0
+1306.2,4,4.0,5.9,1.0,Urban,Single Family,595000.0
+2925.0,2,3.0,23.8,16.89,Rural,Single Family,528200.0
+2873.8,1,2.0,29.4,1.94,Suburban,Condo,426400.0
+2003.5,2,2.0,7.3,21.8,Urban,Townhouse,484400.0
+2360.8,2,2.0,21.6,16.05,Urban,Single Family,575200.0
+752.2,2,2.0,14.2,7.1,Urban,Townhouse,329600.0
+1479.3,1,2.0,5.9,6.88,Urban,Single Family,496500.0
+1979.6,2,2.0,25.6,1.25,Suburban,Single Family,462500.0
+1528.2,2,2.0,8.3,3.47,Suburban,Single Family,435400.0
+2564.3,3,4.0,29.5,1.31,Urban,Single Family,715900.0
+3308.4,3,3.0,8.5,21.15,Rural,Townhouse,440400.0
+1467.6,3,3.0,36.2,7.95,Urban,Condo,401300.0
+1664.3,3,3.0,9.8,1.03,Suburban,Single Family,492500.0
+2286.6,2,2.0,44.8,20.81,Rural,Single Family,281600.0
+3084.4,1,2.0,1.3,1.0,Rural,Townhouse,485100.0
+1441.0,2,2.0,26.1,2.99,Suburban,Single Family,375100.0
+2294.4,4,4.0,16.0,21.92,Suburban,Single Family,569200.0
+3206.4,5,4.0,11.3,11.36,Urban,Condo,737900.0
+1192.0,4,4.0,23.6,9.14,Urban,Condo,396300.0
+1407.0,3,3.0,42.1,24.35,Suburban,Condo,264400.0
+1904.3,3,4.0,45.8,2.17,Urban,Single Family,559200.0
+1848.1,3,4.0,15.2,4.04,Suburban,Single Family,495900.0
+2621.3,4,3.0,7.7,5.99,Urban,Single Family,779400.0
+2290.2,4,4.0,36.0,21.84,Rural,Condo,331300.0
+1120.5,4,4.0,29.1,1.62,Rural,Single Family,350100.0
+2448.9,4,3.0,10.1,18.86,Rural,Single Family,453200.0
+1815.0,3,3.0,38.0,1.0,Suburban,Single Family,478500.0
+2889.2,4,4.0,25.9,3.52,Urban,Townhouse,671700.0
+1786.0,4,4.0,32.7,3.06,Urban,Townhouse,553000.0
+1780.8,3,3.0,18.0,7.44,Suburban,Townhouse,430900.0
+2463.9,4,3.0,22.0,6.73,Suburban,Single Family,656000.0
+2592.5,2,2.0,9.0,47.54,Suburban,Townhouse,408900.0
+2409.9,5,4.0,37.8,5.83,Suburban,Single Family,598900.0
+1172.4,4,4.0,7.9,11.98,Suburban,Single Family,454700.0
+2462.1,2,2.0,38.9,1.0,Urban,Single Family,614500.0
+1550.1,3,3.0,39.9,17.34,Urban,Single Family,478900.0
+2286.5,1,2.0,37.3,6.57,Suburban,Single Family,461000.0
+1324.2,4,4.0,1.0,5.6,Suburban,Condo,357400.0
+2408.9,4,4.0,13.7,1.76,Rural,Single Family,467600.0
+1682.2,3,3.0,23.4,33.99,Suburban,Single Family,403300.0
+1406.1,4,4.0,29.8,11.84,Suburban,Townhouse,425500.0
+2564.0,2,3.0,46.0,3.75,Rural,Townhouse,367300.0
+2290.2,2,3.0,18.8,1.0,Urban,Single Family,679000.0
+1793.9,3,3.0,43.8,21.27,Suburban,Townhouse,381700.0
+2991.7,1,2.0,8.2,11.52,Suburban,Single Family,605100.0
+1894.4,3,4.0,18.6,6.39,Suburban,Single Family,510000.0
+2168.6,2,2.0,2.6,3.71,Urban,Townhouse,560900.0
+2306.0,3,3.0,37.1,15.52,Rural,Townhouse,376000.0
+1790.6,3,3.0,7.5,17.98,Rural,Single Family,389800.0
+2423.3,4,4.0,12.9,6.26,Urban,Single Family,780500.0
+1840.6,2,2.0,38.8,9.83,Urban,Single Family,478100.0
+1911.2,4,3.0,26.7,39.76,Urban,Single Family,511700.0
+2940.3,3,3.0,0.7,50.0,Suburban,Condo,436000.0
+1546.5,3,3.0,0.1,24.49,Suburban,Single Family,442500.0
+750.6,3,3.0,25.5,7.92,Urban,Condo,328500.0
+3084.3,3,3.0,15.2,1.44,Rural,Single Family,488500.0
+3628.6,2,2.0,9.0,20.99,Suburban,Condo,527400.0
+1914.9,3,3.0,30.7,1.0,Suburban,Single Family,503100.0
+1026.6,2,2.0,11.4,4.54,Suburban,Single Family,324000.0
+1969.9,3,4.0,29.6,1.0,Suburban,Single Family,551400.0
+1984.0,3,3.0,19.0,13.28,Suburban,Single Family,485300.0
+2039.8,3,3.0,9.3,5.29,Urban,Condo,491500.0
+1504.2,4,4.0,6.9,9.53,Suburban,Townhouse,489100.0
+2486.1,2,2.0,11.8,7.11,Rural,Townhouse,402800.0
+2454.2,5,5.0,1.5,9.98,Suburban,Single Family,714700.0
+1283.2,4,4.0,15.4,1.5,Rural,Townhouse,339400.0
+2555.5,5,4.0,45.1,1.22,Suburban,Townhouse,554100.0
+3340.6,4,3.0,41.6,13.99,Suburban,Condo,568300.0
+2249.7,2,2.0,18.6,6.65,Urban,Townhouse,550300.0
+1954.4,3,3.0,28.8,6.85,Suburban,Townhouse,415400.0
+2067.6,2,2.0,28.4,1.0,Urban,Single Family,543700.0
+2506.8,4,4.0,41.4,11.11,Urban,Condo,550800.0
+1146.2,3,3.0,11.8,9.81,Urban,Single Family,481000.0
+2245.3,2,2.0,14.8,1.0,Urban,Single Family,601500.0
+1923.5,4,3.0,15.1,1.2,Rural,Condo,344000.0
+3221.7,2,3.0,2.0,9.24,Rural,Single Family,535700.0
+2049.0,3,3.0,15.7,1.0,Suburban,Single Family,563100.0
+3117.4,3,3.0,43.9,3.58,Urban,Single Family,780100.0
+1509.8,2,3.0,45.6,1.65,Rural,Single Family,293200.0
+2490.6,3,3.0,5.5,8.11,Suburban,Condo,483700.0
+2335.3,4,4.0,22.9,8.48,Urban,Condo,538800.0
+1646.0,2,2.0,19.1,10.32,Suburban,Single Family,406000.0
+2252.9,3,3.0,24.5,16.14,Suburban,Condo,388100.0
+2853.3,2,2.0,27.7,5.79,Urban,Townhouse,633100.0
+1962.2,3,3.0,1.0,1.0,Suburban,Condo,424700.0
+1168.7,2,2.0,42.1,23.45,Suburban,Single Family,306200.0
+2139.8,4,4.0,48.7,10.27,Urban,Single Family,670000.0
+1626.6,4,4.0,32.7,5.72,Suburban,Single Family,476100.0
+1951.4,2,2.0,33.0,10.22,Suburban,Single Family,365700.0
+2102.7,3,4.0,26.4,3.02,Suburban,Townhouse,507200.0
+1160.7,3,4.0,16.7,5.13,Rural,Single Family,328900.0
+1212.9,3,3.0,7.4,14.39,Rural,Single Family,299600.0
+2429.6,3,3.0,29.2,12.07,Suburban,Townhouse,465500.0
+1846.8,2,2.0,2.2,33.96,Suburban,Single Family,401800.0
+662.4,2,2.0,41.2,4.14,Suburban,Single Family,285100.0
+2605.2,5,5.0,21.0,10.19,Suburban,Townhouse,601900.0
+2308.0,3,3.0,20.7,8.26,Urban,Condo,540300.0
+1736.0,4,4.0,16.4,1.0,Suburban,Single Family,562300.0
+1386.2,3,3.0,48.5,3.48,Suburban,Condo,292500.0
+2634.8,4,4.0,8.7,35.74,Suburban,Condo,449500.0
+2352.6,2,3.0,7.6,6.13,Rural,Townhouse,399800.0
+3531.9,2,2.0,8.3,1.28,Suburban,Single Family,747700.0
+2393.7,4,4.0,32.9,7.66,Suburban,Townhouse,543600.0
+2374.9,4,3.0,49.6,16.15,Urban,Condo,469800.0
+2053.2,3,4.0,11.8,24.22,Urban,Single Family,619300.0
+2623.7,3,3.0,45.3,12.53,Suburban,Condo,434800.0
+2512.5,3,3.0,13.9,3.9,Suburban,Condo,459000.0
+2876.0,3,3.0,32.4,13.49,Urban,Single Family,694000.0
+1847.6,2,3.0,2.0,12.25,Urban,Townhouse,488400.0
+1897.5,4,4.0,24.8,30.71,Urban,Single Family,565500.0
+1872.1,2,3.0,32.7,12.08,Suburban,Townhouse,399100.0
+2608.7,3,3.0,26.8,8.14,Suburban,Condo,483000.0
+3019.1,2,2.0,11.9,2.38,Suburban,Single Family,613200.0
+1883.9,1,2.0,41.4,9.15,Urban,Single Family,448700.0
+1903.6,3,3.0,48.5,3.69,Urban,Single Family,545100.0
+2332.2,3,3.0,23.0,1.66,Urban,Condo,544000.0
+2007.5,3,4.0,31.8,27.79,Suburban,Single Family,453000.0
+2702.2,2,3.0,39.5,5.5,Urban,Condo,503900.0
+844.0,4,4.0,12.1,19.41,Urban,Single Family,420900.0
+1670.5,3,4.0,43.2,18.05,Rural,Single Family,342400.0
+1696.2,4,4.0,14.0,5.5,Suburban,Condo,407100.0
+804.2,2,2.0,38.8,4.76,Rural,Townhouse,172200.0
+1591.1,3,3.0,5.6,14.1,Urban,Single Family,551000.0
+1619.2,3,3.0,14.4,1.0,Urban,Single Family,612100.0
+2033.4,3,3.0,26.7,15.52,Rural,Single Family,358800.0
+2795.5,2,3.0,26.2,3.33,Suburban,Single Family,586600.0
+2007.9,2,2.0,42.5,2.41,Suburban,Single Family,478000.0
+1552.1,3,3.0,49.8,2.93,Rural,Townhouse,283500.0
+2117.0,2,3.0,5.4,22.12,Suburban,Single Family,512700.0
+2758.5,3,3.0,13.6,26.52,Urban,Single Family,708900.0
+1583.9,2,3.0,17.9,5.5,Suburban,Single Family,442100.0
+1621.9,2,2.0,23.9,12.67,Urban,Single Family,465800.0
+2474.0,3,3.0,24.7,50.0,Urban,Condo,443600.0
+2021.5,3,3.0,42.8,2.12,Urban,Single Family,618400.0
+2525.5,3,4.0,38.5,9.34,Rural,Single Family,476400.0
+2142.1,3,4.0,0.9,2.55,Suburban,Townhouse,498500.0
+2557.0,4,4.0,22.8,32.47,Urban,Condo,553000.0
+1549.7,3,4.0,30.9,1.0,Urban,Townhouse,481200.0
+2143.0,3,3.0,23.0,1.0,Suburban,Condo,403500.0
+2027.8,5,5.0,6.5,5.92,Rural,Condo,379700.0
+1444.8,3,3.0,19.9,1.27,Urban,Townhouse,492200.0
+1243.2,4,3.0,20.6,4.39,Urban,Condo,416900.0
+2547.7,4,4.0,9.4,19.11,Rural,Single Family,486100.0
+1946.4,2,2.0,37.8,4.91,Rural,Condo,283500.0
+1557.1,3,3.0,16.1,1.0,Rural,Condo,290000.0
+2094.2,3,4.0,29.4,40.41,Urban,Condo,395000.0
+2804.3,5,4.0,25.8,1.7,Urban,Single Family,827900.0
+827.2,3,3.0,43.9,8.94,Suburban,Townhouse,275800.0
+1281.9,2,3.0,6.1,8.99,Urban,Single Family,487700.0
+1614.7,3,3.0,5.7,5.28,Rural,Townhouse,302900.0
+2997.5,2,2.0,15.0,1.0,Urban,Single Family,783300.0
+2313.9,4,4.0,21.6,6.96,Suburban,Townhouse,517100.0
+2595.0,3,4.0,14.9,3.57,Rural,Townhouse,475100.0
+1488.7,3,3.0,38.2,13.2,Rural,Single Family,277700.0
+1500.7,4,4.0,12.3,1.0,Suburban,Single Family,519800.0
+2409.7,3,4.0,4.2,15.77,Rural,Single Family,454300.0
+2183.8,3,4.0,20.7,12.63,Urban,Townhouse,546400.0
+2468.3,4,4.0,38.7,12.89,Suburban,Townhouse,496300.0
+2041.2,4,4.0,42.5,12.94,Urban,Townhouse,577200.0
+2311.3,4,4.0,36.7,32.24,Rural,Single Family,404800.0
+2241.7,1,1.0,27.9,1.34,Rural,Condo,258200.0
+2601.1,3,4.0,36.2,1.0,Urban,Townhouse,591400.0
+2618.1,2,2.0,34.1,1.0,Urban,Single Family,617500.0
+1210.5,4,4.0,11.7,8.57,Suburban,Single Family,450800.0
+846.6,3,3.0,27.5,1.3,Urban,Single Family,410500.0
+2731.0,3,4.0,38.5,8.79,Rural,Single Family,469000.0
+2838.9,2,2.0,15.9,9.57,Urban,Single Family,652500.0
+1558.0,3,4.0,32.7,1.32,Suburban,Single Family,468200.0
+1071.3,3,3.0,24.1,19.15,Suburban,Single Family,372800.0
+2207.4,2,2.0,25.2,5.04,Suburban,Single Family,538700.0
+2689.9,2,2.0,4.5,13.3,Urban,Single Family,648300.0
+3192.6,4,4.0,33.3,13.47,Rural,Condo,396300.0
+2449.5,4,3.0,43.3,2.11,Suburban,Single Family,561000.0
+1934.4,2,2.0,7.1,26.68,Suburban,Single Family,438500.0
+1632.0,2,2.0,18.3,3.67,Suburban,Townhouse,347600.0
+2156.6,5,4.0,2.4,38.5,Rural,Single Family,478200.0
+1976.4,3,3.0,1.5,1.12,Rural,Single Family,442000.0
+1561.3,3,3.0,49.5,1.0,Rural,Single Family,326400.0
+3338.3,3,3.0,24.7,2.27,Suburban,Single Family,753200.0
+3185.4,2,2.0,17.8,7.24,Rural,Townhouse,438400.0
+2808.9,1,2.0,13.7,8.92,Urban,Single Family,688100.0
+1615.9,3,4.0,49.0,12.45,Suburban,Single Family,402500.0
+2645.9,1,1.0,12.6,10.59,Suburban,Townhouse,422400.0
+2521.0,1,1.0,36.3,4.52,Suburban,Condo,353000.0
+2406.7,3,4.0,14.2,14.7,Rural,Single Family,511800.0
+2874.8,4,3.0,3.5,1.0,Rural,Single Family,573400.0
+2518.5,4,4.0,34.2,1.0,Suburban,Single Family,637400.0
+2579.2,3,3.0,0.1,1.61,Suburban,Townhouse,543200.0
+2519.4,3,3.0,33.8,1.64,Rural,Townhouse,418500.0
+2347.7,3,3.0,12.5,5.81,Rural,Townhouse,365200.0
+1115.5,3,3.0,37.3,10.97,Suburban,Single Family,315500.0
+2198.5,3,3.0,38.5,45.41,Urban,Single Family,479200.0
+1827.4,3,3.0,36.2,3.09,Urban,Condo,481800.0
+1407.7,3,3.0,1.2,10.81,Rural,Single Family,403500.0
+3125.5,4,3.0,35.2,1.86,Suburban,Condo,519200.0
+3152.8,5,4.0,49.5,1.0,Suburban,Single Family,703600.0
+2938.3,2,2.0,12.1,1.0,Suburban,Single Family,598200.0
+2298.0,3,4.0,13.7,15.5,Suburban,Single Family,573300.0
+2933.4,2,2.0,40.7,47.19,Suburban,Single Family,467900.0
+2157.0,3,4.0,8.0,32.41,Rural,Condo,327500.0
+2267.6,2,3.0,33.0,6.85,Urban,Single Family,629400.0
+1515.8,2,3.0,37.8,1.0,Suburban,Townhouse,352100.0
+2380.3,4,4.0,1.9,2.2,Suburban,Townhouse,591100.0
+2185.0,3,3.0,27.7,19.05,Rural,Condo,282500.0
+1394.5,4,4.0,28.8,2.97,Urban,Townhouse,504500.0
+2120.3,1,2.0,15.2,10.51,Suburban,Condo,343600.0
+2103.8,2,2.0,43.8,4.33,Urban,Condo,424900.0
+3192.6,3,3.0,8.1,8.54,Urban,Single Family,850300.0
+2668.6,2,2.0,18.2,19.54,Suburban,Condo,414200.0
+2156.6,2,3.0,42.4,6.97,Urban,Condo,454300.0
+2294.3,5,5.0,9.5,50.0,Rural,Single Family,397900.0
+2175.6,2,2.0,41.1,5.53,Rural,Townhouse,290900.0
+2032.3,2,2.0,4.0,5.33,Urban,Single Family,602000.0
+1522.2,3,4.0,24.5,8.0,Rural,Townhouse,279000.0
+2062.4,3,3.0,3.8,1.0,Suburban,Single Family,563400.0
+1717.3,3,3.0,33.9,19.59,Suburban,Townhouse,357900.0
+1424.8,3,3.0,39.5,5.72,Rural,Single Family,349500.0
+2446.5,4,4.0,42.5,14.3,Suburban,Townhouse,499700.0
+2376.9,2,2.0,49.1,9.22,Urban,Single Family,585300.0
+1113.7,3,3.0,33.6,10.56,Urban,Townhouse,380300.0
+2078.8,3,3.0,38.5,11.81,Suburban,Single Family,473200.0
+2727.5,4,4.0,25.3,3.46,Rural,Townhouse,457900.0
+2764.3,3,3.0,45.6,19.19,Suburban,Single Family,569200.0
+2745.0,3,3.0,32.2,1.0,Suburban,Single Family,649300.0
+2172.6,2,2.0,44.2,1.0,Urban,Single Family,559000.0
+1659.9,2,2.0,11.8,15.96,Rural,Condo,209200.0
+1521.5,2,2.0,24.8,32.76,Urban,Single Family,350500.0
+2349.9,3,4.0,36.5,3.45,Suburban,Townhouse,488600.0
+2370.0,2,2.0,10.1,1.85,Suburban,Single Family,501700.0
+2896.7,3,3.0,10.6,7.94,Urban,Townhouse,728000.0
+2788.0,2,2.0,48.9,1.75,Urban,Single Family,668700.0
+2073.3,4,4.0,21.7,1.0,Suburban,Single Family,574000.0
+1428.4,4,4.0,9.1,8.1,Urban,Single Family,569300.0
+1964.9,2,2.0,16.6,1.28,Suburban,Single Family,514900.0
+2276.0,1,2.0,19.9,11.23,Rural,Single Family,345800.0
+2032.8,2,2.0,31.2,5.47,Urban,Single Family,527000.0
+1814.8,4,4.0,46.2,31.75,Suburban,Single Family,409400.0
+2296.7,2,2.0,49.3,9.91,Urban,Condo,419300.0
+1857.7,3,4.0,32.6,14.75,Urban,Single Family,583400.0
+1785.7,3,4.0,35.0,7.54,Suburban,Condo,397600.0
+2330.6,4,4.0,16.1,12.5,Suburban,Single Family,630200.0
+1916.8,3,3.0,42.9,19.88,Suburban,Single Family,433800.0
+2291.6,3,3.0,10.9,8.11,Urban,Single Family,708400.0
+2308.5,5,5.0,5.3,8.08,Suburban,Single Family,662400.0
+1489.1,2,3.0,48.7,2.11,Suburban,Single Family,340800.0
+1870.9,4,3.0,43.2,1.0,Rural,Condo,284000.0
+2983.9,2,3.0,15.2,3.86,Suburban,Townhouse,547200.0
+1476.0,3,4.0,33.8,8.78,Rural,Townhouse,281500.0
+922.3,4,4.0,23.4,17.45,Urban,Single Family,427600.0
+1070.1,3,3.0,16.2,8.08,Suburban,Single Family,380200.0
+2166.9,3,3.0,14.3,33.48,Suburban,Townhouse,435200.0
+2167.9,2,2.0,6.8,11.74,Suburban,Single Family,549700.0
+2081.8,3,3.0,27.5,21.17,Suburban,Single Family,439400.0
+2854.2,3,3.0,22.3,50.0,Suburban,Single Family,492500.0
+600.0,3,4.0,25.6,28.2,Rural,Single Family,195700.0
+2379.6,3,3.0,10.8,35.84,Urban,Townhouse,550000.0
+3055.6,3,4.0,46.9,6.4,Rural,Single Family,499100.0
+1495.9,3,3.0,31.9,2.1,Suburban,Single Family,422900.0
+1929.7,2,3.0,45.0,5.2,Suburban,Condo,358200.0
+1713.3,3,3.0,5.5,1.02,Suburban,Condo,421200.0
+1631.3,2,3.0,31.1,1.48,Urban,Single Family,520100.0
+1960.8,4,3.0,42.5,1.0,Rural,Single Family,383600.0
+2977.9,3,3.0,16.5,1.0,Rural,Townhouse,469200.0
+3215.7,2,2.0,9.8,27.8,Rural,Single Family,470700.0
+1955.2,3,4.0,13.3,41.81,Rural,Single Family,348300.0
+3254.9,4,3.0,13.6,13.43,Suburban,Single Family,705900.0
+2170.6,2,2.0,22.4,10.34,Suburban,Single Family,507500.0
+3167.1,2,2.0,16.3,8.12,Rural,Condo,390800.0
+2095.9,1,2.0,13.6,43.69,Urban,Townhouse,414200.0
+2226.0,1,2.0,32.4,4.66,Rural,Condo,310200.0
+2362.0,4,3.0,2.7,18.26,Suburban,Townhouse,530400.0
+3993.7,5,4.0,17.0,3.29,Suburban,Townhouse,762100.0
+2643.7,1,1.0,34.5,3.36,Suburban,Townhouse,463400.0
+1739.8,3,4.0,8.8,14.75,Suburban,Townhouse,448100.0
+2712.0,2,3.0,11.0,17.39,Urban,Single Family,758000.0
+1940.1,3,3.0,10.0,1.48,Suburban,Single Family,551000.0
+1865.9,4,4.0,0.0,12.86,Suburban,Single Family,582900.0
+2677.0,3,3.0,23.7,12.12,Urban,Single Family,716900.0
+2168.0,1,2.0,1.9,2.6,Urban,Single Family,611900.0
+2311.6,3,3.0,13.6,30.73,Suburban,Single Family,506300.0
+2158.1,5,4.0,49.7,8.15,Urban,Townhouse,585400.0
+2345.2,2,2.0,45.9,5.06,Rural,Single Family,389800.0
+2396.5,2,2.0,10.8,4.95,Urban,Single Family,685000.0
+1026.6,2,3.0,15.5,5.13,Suburban,Single Family,376200.0
+2536.6,3,4.0,23.2,1.0,Urban,Single Family,735600.0
+1580.4,3,4.0,42.2,16.76,Suburban,Condo,310400.0
+1313.5,4,4.0,40.1,35.53,Suburban,Single Family,325300.0
+2116.1,4,4.0,6.3,25.8,Suburban,Single Family,596300.0
+2198.7,4,4.0,6.2,5.53,Suburban,Single Family,609200.0
+1747.8,4,4.0,20.8,15.15,Suburban,Condo,411100.0
+2632.0,2,2.0,43.5,4.93,Urban,Townhouse,553700.0
+1371.5,3,3.0,44.1,1.91,Suburban,Single Family,409000.0
+1914.0,2,2.0,5.4,5.48,Suburban,Single Family,488600.0
+1810.8,3,3.0,28.7,5.62,Suburban,Townhouse,399700.0
+2123.0,4,4.0,7.8,2.36,Suburban,Condo,448900.0
+2311.7,3,4.0,34.3,6.03,Suburban,Single Family,603900.0
+1565.4,5,4.0,45.8,7.2,Suburban,Single Family,486300.0
+2570.1,3,4.0,22.7,3.54,Urban,Single Family,772400.0
+2186.5,3,4.0,4.2,1.0,Urban,Single Family,760200.0
+1052.7,3,3.0,29.0,3.03,Urban,Townhouse,383300.0
+1014.0,2,3.0,20.4,24.64,Suburban,Condo,244700.0
+2142.9,2,2.0,40.5,9.78,Rural,Condo,270700.0
+2021.8,3,4.0,17.0,4.53,Suburban,Townhouse,455200.0
+2090.0,2,2.0,43.7,3.56,Suburban,Single Family,450100.0
+2133.8,4,4.0,13.7,12.24,Urban,Condo,544300.0
+2280.8,2,2.0,7.9,2.41,Rural,Single Family,415600.0
+2699.6,2,2.0,15.3,2.93,Urban,Single Family,697900.0
+1505.6,4,4.0,1.7,21.17,Suburban,Townhouse,421700.0
+1470.3,2,3.0,14.1,6.85,Rural,Single Family,386400.0
+1515.9,4,3.0,33.0,2.03,Suburban,Condo,313200.0
+2317.6,3,4.0,7.1,1.0,Urban,Condo,580700.0
+2872.1,2,3.0,5.6,40.35,Urban,Townhouse,568900.0
+1899.8,3,3.0,6.6,1.0,Suburban,Townhouse,458600.0
+699.0,3,3.0,3.9,8.68,Urban,Single Family,419900.0
+1161.7,4,4.0,43.7,12.18,Suburban,Single Family,407100.0
+1666.8,4,3.0,47.2,9.32,Suburban,Townhouse,403500.0
+1826.5,3,4.0,2.3,5.64,Urban,Townhouse,574200.0
+1913.1,3,3.0,38.0,22.12,Urban,Condo,423300.0
+2172.4,3,4.0,36.9,24.59,Rural,Single Family,412100.0
+1969.2,3,3.0,49.8,5.92,Suburban,Single Family,485800.0
+2758.6,5,5.0,17.4,8.17,Suburban,Single Family,708100.0
+1757.9,3,4.0,14.3,8.26,Suburban,Townhouse,457600.0
+1649.9,3,3.0,22.7,12.8,Urban,Townhouse,477700.0
+2427.7,3,3.0,42.8,2.52,Suburban,Condo,403500.0
+1259.3,4,4.0,36.4,1.0,Suburban,Single Family,409900.0
+2376.0,5,4.0,23.6,6.2,Suburban,Single Family,592000.0
+2209.5,2,2.0,12.2,1.26,Rural,Single Family,417800.0
+2064.5,2,3.0,36.4,7.23,Rural,Single Family,377700.0
+3071.2,3,3.0,42.7,18.07,Suburban,Single Family,575100.0
+1789.1,3,4.0,20.0,6.97,Suburban,Townhouse,469000.0
+3345.0,3,4.0,33.4,8.63,Suburban,Single Family,708000.0
+2019.2,1,2.0,20.0,10.23,Suburban,Single Family,475200.0
+1409.3,3,3.0,23.9,15.32,Urban,Townhouse,430100.0
+2190.6,3,3.0,26.2,9.54,Rural,Condo,290800.0
+1525.8,3,3.0,38.8,6.25,Rural,Single Family,340100.0
+1714.0,3,3.0,48.9,6.0,Urban,Single Family,529500.0
+2380.3,3,4.0,22.2,2.33,Rural,Townhouse,396500.0
+2472.2,3,3.0,17.1,6.15,Rural,Townhouse,369200.0
+1789.1,4,4.0,18.7,15.99,Suburban,Condo,395900.0
+2722.7,3,4.0,6.7,5.62,Rural,Single Family,499500.0
+2821.4,3,4.0,14.8,4.9,Urban,Single Family,827100.0
+2983.1,3,3.0,4.3,8.94,Urban,Condo,611800.0
+2457.1,2,2.0,21.4,2.0,Urban,Single Family,696200.0
+2940.8,2,2.0,8.4,1.0,Suburban,Single Family,593400.0
+1059.1,3,4.0,17.3,14.03,Suburban,Condo,303600.0
+1965.6,4,4.0,39.7,3.69,Rural,Single Family,452300.0
+1647.1,3,3.0,12.3,3.28,Urban,Townhouse,489000.0
+2219.2,2,3.0,30.6,22.25,Urban,Condo,421400.0
+1818.6,3,3.0,45.1,26.08,Suburban,Single Family,389800.0
+2053.6,2,2.0,28.3,7.58,Urban,Townhouse,465600.0
+3241.7,3,3.0,9.7,10.72,Suburban,Single Family,710900.0
+2051.6,4,4.0,17.2,36.49,Suburban,Condo,351300.0
+2390.0,3,3.0,29.5,5.5,Rural,Condo,333700.0
+2015.3,3,4.0,25.3,21.34,Suburban,Condo,391400.0
+2193.9,3,4.0,7.4,14.22,Urban,Single Family,674600.0
+2153.5,3,3.0,22.3,32.35,Urban,Townhouse,463000.0
+2410.0,4,4.0,27.2,2.77,Urban,Condo,592200.0
+2825.9,3,4.0,13.4,17.65,Rural,Townhouse,453100.0
+3105.5,3,3.0,30.6,1.86,Suburban,Townhouse,559800.0
+2329.6,3,3.0,3.5,17.6,Suburban,Single Family,536600.0
+2491.9,2,3.0,16.8,4.16,Urban,Condo,503500.0
+1482.5,2,2.0,40.2,1.0,Rural,Single Family,310600.0
+2099.0,2,3.0,13.0,18.93,Urban,Single Family,589100.0
+2695.4,3,3.0,30.3,1.0,Suburban,Condo,491100.0
+2652.3,4,3.0,20.5,20.04,Suburban,Condo,453400.0
+2272.7,3,3.0,15.8,2.3,Urban,Condo,504900.0
+2664.1,2,3.0,45.8,8.93,Suburban,Single Family,561000.0
+2434.6,2,2.0,17.2,1.0,Urban,Single Family,649600.0
+2846.2,3,4.0,11.8,1.0,Suburban,Single Family,695800.0
+2317.8,4,3.0,45.5,3.16,Rural,Single Family,397100.0
+1943.7,3,4.0,37.3,4.81,Suburban,Condo,375000.0
+2344.8,4,3.0,34.1,2.07,Rural,Townhouse,420000.0
+600.0,4,4.0,2.5,1.28,Suburban,Single Family,395000.0
+2372.1,2,2.0,6.6,1.64,Urban,Single Family,691900.0
+600.0,3,4.0,31.9,7.16,Suburban,Single Family,263800.0
+1150.4,5,5.0,10.5,1.0,Suburban,Condo,387000.0
+2412.0,3,4.0,11.3,25.89,Urban,Townhouse,580000.0
+2427.0,2,3.0,39.0,26.51,Suburban,Single Family,512200.0
+1475.8,4,4.0,14.3,1.0,Suburban,Single Family,489000.0
+1737.0,4,4.0,3.6,13.22,Suburban,Single Family,556700.0
+2944.9,3,3.0,1.8,12.32,Urban,Single Family,825700.0
+1869.3,3,3.0,22.2,8.66,Rural,Condo,277300.0
+3450.9,2,2.0,30.9,3.06,Suburban,Townhouse,575500.0
+2148.9,4,4.0,43.4,8.7,Urban,Single Family,648100.0
+2386.7,3,4.0,5.5,20.53,Urban,Townhouse,570100.0
+3087.8,1,2.0,9.8,3.68,Rural,Single Family,481400.0
+2226.0,3,3.0,26.5,16.77,Suburban,Single Family,545400.0
+1568.6,5,4.0,18.2,6.65,Suburban,Townhouse,476700.0
+2086.4,4,4.0,24.1,23.76,Urban,Single Family,623000.0
+2129.3,2,3.0,46.2,10.24,Suburban,Single Family,461200.0
+1358.4,2,2.0,27.2,18.61,Suburban,Condo,273500.0
+2001.6,4,4.0,20.8,32.37,Urban,Condo,471500.0
+1719.5,4,4.0,49.5,6.06,Rural,Single Family,358900.0
+2686.1,3,4.0,3.3,12.06,Urban,Townhouse,713900.0
+2170.1,3,3.0,46.6,37.87,Urban,Single Family,526400.0
+1986.0,3,4.0,25.1,50.0,Suburban,Townhouse,377400.0
+2088.4,3,3.0,25.2,8.86,Suburban,Single Family,498300.0
+2279.4,2,3.0,46.1,30.65,Urban,Townhouse,416400.0
+2507.8,2,2.0,25.4,4.89,Suburban,Single Family,534700.0
+1570.2,2,3.0,21.9,5.5,Urban,Condo,396800.0
+1545.9,4,3.0,13.6,29.63,Suburban,Condo,287900.0
+2790.7,2,2.0,32.9,10.65,Suburban,Single Family,566300.0
+1910.8,2,3.0,28.5,19.13,Rural,Townhouse,326200.0
+1328.2,3,4.0,10.7,4.95,Suburban,Single Family,480300.0
+2407.4,2,2.0,35.5,17.56,Suburban,Townhouse,398500.0
+2418.8,2,2.0,32.2,20.59,Suburban,Single Family,457200.0
+1262.2,3,3.0,19.9,5.29,Urban,Single Family,506700.0
+2283.1,3,4.0,0.2,7.72,Urban,Townhouse,631500.0
+2576.6,3,3.0,22.3,4.37,Rural,Single Family,483200.0
+2367.1,4,3.0,0.3,23.41,Urban,Single Family,715100.0
+2516.5,2,2.0,3.7,12.93,Suburban,Single Family,586600.0
+1335.5,4,3.0,21.5,1.96,Urban,Single Family,522100.0
+2342.0,4,3.0,4.1,33.44,Rural,Single Family,436100.0
+1974.5,4,4.0,13.8,11.41,Urban,Townhouse,572400.0
+1870.0,3,4.0,32.8,5.37,Rural,Townhouse,339800.0
+2654.9,3,3.0,15.4,10.61,Suburban,Single Family,632500.0
+3008.0,3,4.0,49.9,2.6,Urban,Single Family,789400.0
+3190.7,3,3.0,45.8,4.07,Suburban,Townhouse,600700.0
+2912.6,1,1.0,29.3,20.99,Suburban,Townhouse,449100.0
+2086.4,5,5.0,48.3,4.02,Urban,Condo,527900.0
+2354.6,3,3.0,43.4,42.18,Urban,Single Family,513000.0
+2594.8,4,4.0,15.9,2.91,Suburban,Single Family,627000.0
+2220.3,3,3.0,37.5,24.14,Suburban,Townhouse,445300.0
+2225.8,1,1.0,6.8,24.53,Urban,Single Family,512400.0
+2627.8,3,3.0,34.2,13.77,Rural,Single Family,454600.0
+2115.6,3,3.0,24.6,2.78,Urban,Single Family,658600.0
+1727.0,3,4.0,0.8,5.09,Urban,Condo,462300.0
+1909.6,3,4.0,13.7,8.04,Suburban,Single Family,513700.0
+2517.7,2,2.0,47.8,16.43,Urban,Townhouse,527900.0
+2151.7,3,3.0,15.8,43.36,Urban,Townhouse,475200.0
+2347.3,3,4.0,9.1,12.41,Suburban,Single Family,580700.0
+2538.6,5,4.0,9.4,13.06,Urban,Condo,607700.0
+1932.6,2,2.0,24.0,16.86,Urban,Townhouse,472500.0
+2588.6,3,3.0,42.1,6.65,Suburban,Single Family,588500.0
+2369.7,2,2.0,37.9,2.78,Suburban,Townhouse,405300.0
+1433.8,3,3.0,21.8,25.67,Rural,Single Family,341100.0
+2986.5,3,3.0,10.4,45.41,Suburban,Single Family,598500.0
+1859.6,3,3.0,2.3,18.84,Suburban,Townhouse,430700.0
+1190.0,5,4.0,23.1,3.6,Urban,Townhouse,467700.0
+1543.9,2,3.0,40.7,11.28,Suburban,Single Family,407300.0
+1557.8,3,4.0,36.5,12.88,Urban,Condo,405800.0
+2180.3,1,1.0,20.4,6.12,Urban,Townhouse,436600.0
+1991.2,2,2.0,29.7,12.35,Rural,Townhouse,294300.0
+1954.6,3,3.0,21.8,39.78,Suburban,Single Family,498300.0
+2509.4,1,2.0,29.0,7.69,Suburban,Single Family,504100.0
+2347.1,3,3.0,25.9,8.47,Urban,Single Family,643100.0
+2333.3,3,4.0,34.0,13.05,Urban,Townhouse,542400.0
+2387.7,3,3.0,25.4,7.96,Suburban,Single Family,605700.0
+2507.4,3,3.0,47.0,20.97,Suburban,Townhouse,462000.0
+927.4,3,3.0,21.4,6.11,Suburban,Single Family,400800.0
+1938.6,3,3.0,0.8,11.59,Urban,Townhouse,557300.0
+885.5,1,1.0,11.8,17.67,Urban,Condo,262800.0
+2170.9,2,2.0,25.0,3.06,Suburban,Townhouse,414500.0
+2147.3,3,3.0,27.0,8.42,Suburban,Townhouse,460300.0
+2756.4,5,4.0,27.6,7.43,Urban,Condo,630500.0
+2838.8,1,1.0,35.7,6.72,Urban,Single Family,653400.0
+2267.6,3,4.0,13.7,5.74,Urban,Townhouse,621500.0
+1859.8,4,4.0,33.2,2.23,Urban,Condo,472700.0
+2431.4,4,4.0,35.2,14.08,Suburban,Townhouse,507500.0
+1843.8,3,3.0,20.6,1.3,Urban,Single Family,569000.0
+2149.2,3,4.0,20.1,25.35,Suburban,Condo,336700.0
+2722.0,3,3.0,8.9,4.88,Suburban,Single Family,667800.0
+1826.5,4,4.0,20.7,4.15,Rural,Single Family,418500.0
+2617.3,2,2.0,39.3,4.67,Rural,Single Family,411100.0
+2542.9,4,4.0,45.4,28.78,Urban,Single Family,663800.0
+1596.2,1,2.0,29.7,5.02,Urban,Single Family,485300.0
+2714.9,4,4.0,15.0,9.59,Urban,Single Family,809900.0
+2555.2,2,2.0,34.1,1.46,Suburban,Condo,461900.0
+2209.1,2,2.0,37.0,21.95,Urban,Single Family,529200.0
+1707.9,1,1.0,16.6,26.0,Suburban,Single Family,349300.0
+1651.7,3,4.0,41.3,1.0,Urban,Condo,433500.0
+1838.2,3,4.0,3.7,4.38,Urban,Condo,472800.0
+2464.7,2,2.0,0.5,2.24,Suburban,Single Family,610000.0
+1595.7,3,3.0,6.1,45.55,Suburban,Single Family,325600.0
+2403.8,3,4.0,7.8,2.98,Suburban,Townhouse,533800.0
+1429.8,4,3.0,43.9,16.36,Rural,Condo,238000.0
+2031.6,4,4.0,21.2,18.82,Urban,Townhouse,536800.0
+2213.6,3,4.0,13.7,31.92,Urban,Single Family,603100.0
+3568.2,2,3.0,21.5,5.53,Suburban,Townhouse,669600.0
+1351.2,2,2.0,19.7,1.49,Suburban,Townhouse,371500.0
+3003.8,4,4.0,15.1,1.01,Suburban,Townhouse,621200.0
+2236.9,2,2.0,6.9,11.13,Urban,Condo,462200.0
+2388.5,3,4.0,32.8,14.34,Rural,Townhouse,345500.0
+2218.6,4,3.0,6.8,6.12,Urban,Townhouse,640000.0
+2407.9,5,4.0,38.8,12.13,Suburban,Townhouse,518200.0
+2060.9,3,3.0,10.1,9.49,Suburban,Townhouse,421800.0
+2993.3,3,4.0,36.6,6.89,Rural,Single Family,512600.0
+1885.2,3,4.0,40.3,13.51,Suburban,Single Family,481800.0
+2806.7,4,3.0,6.3,1.48,Rural,Townhouse,497700.0
+1776.3,1,1.0,4.3,2.35,Urban,Townhouse,449700.0
+2115.1,2,2.0,47.5,14.58,Suburban,Single Family,413200.0
+1528.3,3,4.0,23.2,49.94,Rural,Single Family,323800.0
+2413.9,2,2.0,31.5,12.54,Suburban,Townhouse,433400.0
+2988.2,3,3.0,1.2,6.89,Suburban,Townhouse,620700.0
+2105.1,3,3.0,13.9,17.68,Rural,Single Family,391000.0
+2035.8,4,4.0,25.3,50.0,Urban,Single Family,549200.0
+1503.5,4,4.0,44.3,4.77,Suburban,Single Family,423500.0
+2017.0,3,3.0,13.6,4.79,Rural,Condo,311300.0
+1226.2,4,4.0,38.8,1.0,Rural,Condo,233100.0
+1620.5,2,2.0,33.1,5.71,Rural,Townhouse,257400.0
+2281.5,3,3.0,5.8,1.22,Rural,Single Family,498800.0
+2915.0,2,3.0,14.7,28.56,Urban,Townhouse,582600.0
+3779.3,4,4.0,11.9,36.88,Rural,Single Family,606200.0
+1809.8,4,3.0,22.1,1.81,Suburban,Condo,440700.0
+2982.5,4,3.0,31.8,50.0,Suburban,Single Family,549700.0
+2291.4,4,3.0,21.7,8.88,Suburban,Single Family,602700.0
+2062.3,5,5.0,12.2,1.0,Rural,Townhouse,454300.0
+2400.9,2,2.0,34.8,32.85,Suburban,Single Family,439400.0
+2185.9,4,4.0,29.2,5.78,Rural,Townhouse,411500.0
+2214.0,3,3.0,26.0,21.83,Urban,Townhouse,562300.0
+1913.2,3,3.0,27.7,5.54,Urban,Single Family,577500.0
+1339.1,3,3.0,11.1,3.25,Suburban,Single Family,428300.0
+1254.7,3,4.0,34.0,10.15,Urban,Townhouse,391100.0
+2528.9,2,2.0,19.4,2.02,Suburban,Condo,455200.0
+1989.5,2,3.0,18.2,17.73,Urban,Single Family,583900.0
+1804.3,2,3.0,7.5,21.1,Suburban,Single Family,438200.0
+2154.9,3,4.0,29.8,3.0,Urban,Townhouse,524300.0
+2611.1,4,4.0,30.1,16.63,Urban,Single Family,709600.0
+2254.6,3,3.0,17.0,14.67,Suburban,Townhouse,483700.0
+1769.5,3,3.0,43.0,38.37,Urban,Townhouse,374700.0
+2861.2,3,3.0,42.3,1.31,Urban,Single Family,740900.0
+3065.9,3,4.0,5.5,2.35,Urban,Townhouse,743200.0
+2436.8,2,3.0,34.8,5.61,Urban,Single Family,660800.0
+2714.7,4,4.0,19.7,2.65,Suburban,Single Family,688000.0
+2870.3,2,2.0,50.0,6.28,Urban,Townhouse,580800.0
+2805.5,3,3.0,11.3,1.05,Suburban,Condo,513300.0
+2506.2,4,4.0,14.0,18.21,Suburban,Townhouse,550600.0
+2497.0,3,3.0,22.1,14.48,Suburban,Single Family,578200.0
+2451.4,4,3.0,13.4,7.7,Suburban,Townhouse,516300.0
+1513.5,2,2.0,34.6,34.17,Urban,Single Family,374400.0
+2556.4,4,4.0,24.0,50.0,Rural,Single Family,428100.0
+1363.6,3,3.0,11.0,6.46,Suburban,Single Family,474200.0
+1689.1,4,3.0,25.3,33.35,Urban,Single Family,512000.0
+2906.1,3,3.0,44.4,6.98,Rural,Single Family,450400.0
+2637.3,4,3.0,39.6,20.28,Suburban,Condo,414000.0
+3012.7,5,4.0,24.9,21.43,Suburban,Single Family,678100.0
+1992.4,3,4.0,14.4,5.26,Rural,Condo,335500.0
+1481.7,4,4.0,9.0,13.08,Urban,Townhouse,509600.0
+2010.5,3,4.0,43.9,5.87,Rural,Single Family,366000.0
+2209.2,3,4.0,35.5,17.55,Suburban,Single Family,488000.0
+2195.8,4,4.0,28.6,6.34,Suburban,Single Family,530100.0
+2807.5,3,3.0,44.0,1.94,Urban,Single Family,647100.0
+1940.5,3,4.0,6.1,21.57,Urban,Townhouse,532700.0
+2354.2,2,2.0,34.1,17.63,Rural,Condo,337500.0
+1576.6,2,2.0,10.8,20.72,Urban,Condo,401500.0
+2411.2,4,4.0,6.0,15.71,Urban,Single Family,721500.0
+2151.8,3,3.0,23.3,20.84,Suburban,Single Family,502600.0
+1715.1,3,3.0,19.4,2.91,Suburban,Single Family,456100.0
+2013.2,2,2.0,47.1,18.3,Urban,Condo,331500.0
+2043.2,3,3.0,16.2,3.15,Rural,Single Family,395300.0
+1993.3,4,4.0,40.7,12.02,Suburban,Single Family,509900.0
+3177.4,4,4.0,37.4,12.51,Rural,Townhouse,463200.0
+2092.9,2,2.0,33.4,5.14,Urban,Townhouse,491300.0
+2008.5,3,3.0,46.0,12.83,Urban,Single Family,563700.0
+933.5,3,4.0,20.4,18.2,Suburban,Townhouse,303300.0
+1631.4,3,4.0,19.5,9.31,Urban,Single Family,575500.0
+1997.4,3,3.0,8.0,1.67,Suburban,Single Family,528500.0
+1752.2,3,3.0,13.8,3.81,Urban,Single Family,567700.0
+2951.4,3,3.0,44.0,18.94,Suburban,Single Family,545800.0
+2054.3,3,3.0,23.7,7.84,Rural,Condo,325700.0
+2897.3,3,3.0,17.1,6.05,Rural,Single Family,503700.0
+2185.8,3,3.0,10.8,29.72,Rural,Townhouse,296100.0
+2171.6,4,3.0,24.2,6.75,Rural,Single Family,438200.0
+2098.5,3,3.0,35.8,43.62,Suburban,Townhouse,325700.0
+2152.2,3,3.0,14.3,14.7,Suburban,Condo,446300.0
+3146.9,4,4.0,37.9,25.85,Rural,Single Family,492000.0
+804.6,4,4.0,31.5,7.17,Rural,Condo,240400.0
+989.1,2,2.0,39.4,22.03,Rural,Townhouse,200100.0
+1835.0,3,3.0,12.5,4.1,Suburban,Townhouse,426900.0
+2158.4,2,2.0,31.6,4.74,Urban,Single Family,576000.0
+2550.3,3,3.0,7.7,16.44,Rural,Townhouse,417200.0
+2424.4,2,2.0,18.2,1.73,Rural,Single Family,433600.0
+1927.1,3,4.0,36.2,5.73,Suburban,Condo,395200.0
+2741.0,2,3.0,31.6,14.42,Rural,Condo,302800.0
+2747.5,3,3.0,9.4,35.65,Suburban,Single Family,582200.0
+2256.8,4,4.0,42.9,3.52,Rural,Condo,329900.0
+2708.3,3,4.0,2.7,23.0,Urban,Condo,581600.0
+2308.1,4,4.0,29.8,9.13,Rural,Townhouse,420600.0
+1824.3,5,4.0,49.2,50.0,Urban,Single Family,493200.0
+2554.7,4,4.0,26.6,27.56,Urban,Single Family,697300.0
+2214.2,2,2.0,40.0,10.78,Urban,Single Family,562500.0
+2150.8,4,4.0,29.8,19.52,Suburban,Single Family,553400.0
+3004.3,1,1.0,39.2,1.0,Urban,Condo,540200.0
+728.5,3,3.0,32.8,24.75,Rural,Single Family,209400.0
+1327.7,4,4.0,34.6,4.52,Suburban,Townhouse,396200.0
+1461.5,3,3.0,11.4,18.4,Rural,Townhouse,313000.0
+1939.3,3,3.0,37.1,10.88,Urban,Townhouse,475900.0
+2002.3,3,3.0,11.9,5.35,Urban,Single Family,609400.0
+1275.8,4,3.0,49.0,32.8,Suburban,Townhouse,292500.0
+1578.6,3,4.0,11.4,1.0,Suburban,Townhouse,439800.0
+1650.7,3,3.0,11.8,6.87,Suburban,Townhouse,392700.0
+3575.3,4,3.0,42.9,5.08,Rural,Single Family,585800.0
+3195.0,2,3.0,12.1,3.54,Rural,Townhouse,501500.0
+1911.2,2,2.0,18.0,11.49,Suburban,Single Family,413900.0
+1939.1,3,4.0,35.7,11.48,Rural,Townhouse,358900.0
+1483.5,5,4.0,7.9,10.06,Suburban,Single Family,469800.0
+1043.3,2,2.0,8.0,13.75,Suburban,Single Family,331200.0
+2082.2,2,3.0,24.3,4.07,Suburban,Condo,431800.0
+1571.2,2,3.0,12.2,38.99,Urban,Single Family,423300.0
+2100.8,4,3.0,11.8,1.0,Urban,Condo,539600.0
+1221.9,2,3.0,0.5,32.49,Suburban,Condo,286300.0
+1708.1,3,4.0,18.5,1.0,Suburban,Single Family,476300.0
+2236.2,5,4.0,15.9,5.26,Urban,Single Family,759600.0
+2362.4,1,1.0,1.6,8.26,Suburban,Single Family,510200.0
+2392.1,3,3.0,31.1,2.74,Urban,Condo,561900.0
+1384.1,3,3.0,31.3,7.27,Urban,Townhouse,396500.0
+2645.7,4,3.0,3.5,6.51,Rural,Single Family,512100.0
+1685.9,3,4.0,15.9,15.19,Suburban,Single Family,458900.0
+2517.1,3,4.0,43.6,5.9,Urban,Single Family,660600.0
+2143.8,2,2.0,29.1,7.74,Suburban,Townhouse,441500.0
+1351.7,3,3.0,20.6,4.8,Suburban,Single Family,433000.0
+1966.6,4,4.0,23.3,50.0,Suburban,Single Family,427700.0
+2361.9,2,2.0,10.4,3.11,Rural,Condo,317900.0
+2505.5,3,3.0,40.6,7.7,Suburban,Single Family,540500.0
+2068.2,4,4.0,45.7,11.91,Suburban,Single Family,506100.0
+3038.4,1,1.0,45.5,5.69,Suburban,Townhouse,434800.0
+2734.4,2,2.0,11.2,1.0,Suburban,Condo,460600.0
+2001.1,3,3.0,15.5,10.47,Urban,Single Family,609000.0
+2585.1,3,4.0,8.0,7.61,Urban,Condo,567800.0
+3271.6,2,2.0,15.4,1.0,Rural,Single Family,534200.0
+3287.1,3,3.0,16.6,10.28,Suburban,Condo,541900.0
+1437.8,2,2.0,31.7,3.75,Suburban,Single Family,368700.0
+1612.6,3,4.0,9.5,15.89,Urban,Townhouse,493500.0
+3011.3,3,3.0,46.0,1.0,Rural,Single Family,547300.0
+1536.2,3,3.0,5.2,6.86,Urban,Condo,488300.0
+1382.9,2,2.0,0.3,3.93,Suburban,Condo,302800.0
+1868.0,4,3.0,42.7,1.0,Rural,Single Family,370600.0
+2393.7,2,3.0,35.2,26.0,Suburban,Single Family,448200.0
+2090.6,4,3.0,17.8,7.73,Rural,Townhouse,405700.0
+1772.7,3,3.0,29.8,5.52,Urban,Single Family,555100.0
+1759.0,4,4.0,11.2,18.84,Suburban,Townhouse,454000.0
+1736.8,2,2.0,8.4,7.31,Rural,Townhouse,357600.0
+1639.9,2,2.0,23.6,12.9,Suburban,Single Family,400500.0
+3473.3,3,3.0,17.7,7.64,Suburban,Single Family,749100.0
+2322.6,1,1.0,30.8,6.7,Suburban,Condo,361500.0
+2664.3,2,3.0,10.9,13.26,Suburban,Single Family,574400.0
+1866.3,3,4.0,33.1,1.0,Rural,Townhouse,374800.0
+2042.1,4,3.0,38.3,7.46,Suburban,Single Family,497600.0
+1736.1,2,2.0,8.3,38.15,Rural,Single Family,324400.0
+612.0,4,3.0,2.2,1.71,Suburban,Single Family,378700.0
+1350.8,4,4.0,22.0,21.1,Suburban,Single Family,420900.0
+1099.8,4,3.0,38.7,3.26,Urban,Townhouse,382000.0
+845.1,3,3.0,32.5,25.45,Suburban,Single Family,262300.0
+1456.7,3,3.0,35.1,2.05,Rural,Townhouse,281300.0
+2918.5,3,4.0,20.1,5.86,Suburban,Townhouse,527900.0
+2124.2,3,4.0,11.7,10.7,Urban,Single Family,664500.0
+2898.5,4,3.0,26.6,47.6,Suburban,Single Family,541700.0
+2388.4,2,3.0,10.2,3.56,Suburban,Townhouse,520000.0
+2603.9,3,3.0,36.3,17.29,Rural,Townhouse,383700.0
+1627.5,2,3.0,9.8,5.61,Urban,Townhouse,462400.0
+2453.9,4,3.0,14.6,19.59,Urban,Single Family,686600.0
+2572.7,3,3.0,25.3,12.69,Suburban,Condo,436000.0
+1815.5,3,3.0,24.3,1.04,Urban,Single Family,633200.0
+2474.5,4,4.0,30.0,9.42,Rural,Townhouse,394200.0
+2478.4,5,4.0,21.9,1.87,Suburban,Single Family,652400.0
+1831.3,2,3.0,46.0,4.11,Suburban,Townhouse,349200.0
+1498.8,4,3.0,42.0,10.28,Urban,Single Family,472400.0
+1463.2,4,4.0,44.0,2.59,Suburban,Townhouse,406500.0
+2200.2,1,1.0,31.5,32.59,Rural,Single Family,292700.0
+2339.7,4,4.0,31.8,7.17,Suburban,Townhouse,546500.0
+1690.3,3,3.0,30.5,9.14,Urban,Single Family,562800.0
+2165.4,3,4.0,21.7,9.59,Urban,Townhouse,631200.0
+2480.9,3,4.0,16.1,6.02,Rural,Single Family,481200.0
+2508.6,2,2.0,29.6,5.33,Rural,Single Family,410900.0
+3050.1,2,2.0,1.3,12.08,Urban,Townhouse,634400.0
+2890.6,2,2.0,0.4,23.94,Suburban,Single Family,607000.0
+1569.3,2,2.0,42.6,16.69,Urban,Single Family,416400.0
+3126.5,3,4.0,2.3,2.48,Suburban,Condo,584900.0
+1842.0,3,4.0,26.2,26.82,Urban,Condo,386700.0
+2756.0,2,2.0,30.7,14.92,Rural,Condo,332300.0
+2189.4,3,4.0,9.9,26.06,Rural,Single Family,422400.0
+1911.0,3,3.0,44.8,5.13,Urban,Single Family,561400.0
+1101.5,3,4.0,9.5,26.72,Suburban,Townhouse,312700.0
+2050.5,4,4.0,44.2,2.77,Urban,Single Family,673700.0
+1245.6,3,3.0,38.1,19.46,Urban,Townhouse,409100.0
+2711.0,4,3.0,12.0,7.39,Urban,Single Family,758600.0
+3029.7,2,2.0,7.5,1.0,Urban,Condo,617300.0
+1687.8,3,3.0,15.8,32.22,Rural,Townhouse,213300.0
+2325.1,5,4.0,19.9,27.43,Urban,Single Family,710600.0
+1729.3,4,4.0,12.3,2.82,Rural,Single Family,386100.0
+1785.5,3,3.0,49.9,4.43,Urban,Single Family,515800.0
+2599.2,3,4.0,11.5,17.31,Suburban,Single Family,581800.0
+2127.6,3,3.0,41.5,17.15,Suburban,Townhouse,406600.0
+3159.0,3,3.0,8.0,15.74,Rural,Single Family,553400.0
+1870.3,4,4.0,49.0,1.0,Urban,Single Family,565600.0
+2729.6,5,5.0,11.3,2.7,Urban,Single Family,875100.0
+2206.5,3,3.0,21.1,1.58,Suburban,Townhouse,476200.0
+2611.6,2,3.0,27.9,8.57,Suburban,Single Family,601700.0
+1890.6,3,3.0,6.0,1.0,Suburban,Single Family,555200.0
+2121.3,2,3.0,40.8,1.57,Urban,Condo,418000.0
+2083.0,2,2.0,13.7,10.72,Urban,Single Family,568500.0
+1665.1,3,3.0,27.5,1.88,Rural,Single Family,406500.0
+2534.0,3,3.0,27.5,15.46,Suburban,Condo,446000.0
+2527.1,2,3.0,30.1,1.35,Suburban,Single Family,545000.0
+2494.3,2,3.0,2.8,28.86,Urban,Condo,482800.0
+3041.4,1,2.0,8.4,3.12,Urban,Townhouse,644200.0
+2990.6,4,4.0,8.1,3.56,Rural,Townhouse,487500.0
+1932.5,3,3.0,15.1,1.0,Suburban,Single Family,493800.0
+2366.4,1,1.0,7.2,16.49,Urban,Single Family,552300.0
+1788.3,1,2.0,46.1,7.49,Rural,Single Family,323500.0
+2163.5,3,3.0,25.6,50.0,Suburban,Single Family,410100.0
+1802.1,2,2.0,31.2,1.59,Urban,Single Family,522100.0
+3089.6,3,3.0,17.9,23.05,Suburban,Townhouse,556600.0
+2360.9,3,4.0,13.8,2.46,Suburban,Townhouse,587900.0
+2023.5,4,3.0,25.2,11.75,Suburban,Single Family,527100.0
+2842.3,2,2.0,14.7,4.53,Suburban,Townhouse,556600.0
+891.0,3,4.0,17.2,8.16,Suburban,Condo,279700.0
+981.8,2,2.0,22.6,1.71,Urban,Townhouse,344200.0
+2611.6,5,4.0,25.3,12.79,Rural,Townhouse,444200.0
+2185.1,5,5.0,49.2,6.35,Suburban,Townhouse,493300.0
+2295.3,3,3.0,11.2,1.0,Suburban,Single Family,588500.0
+1380.7,3,4.0,24.4,3.99,Suburban,Single Family,473800.0
+2136.5,2,2.0,7.5,1.0,Suburban,Condo,387400.0
+3312.0,4,3.0,17.5,2.07,Suburban,Townhouse,651900.0
+2628.0,3,3.0,35.9,20.79,Suburban,Townhouse,490900.0
+2248.4,2,3.0,8.7,4.85,Rural,Condo,312200.0
+1895.3,3,3.0,29.1,15.9,Rural,Single Family,389800.0
+1921.1,3,3.0,20.8,17.42,Rural,Single Family,376300.0
+915.1,4,4.0,2.6,1.0,Urban,Townhouse,469800.0
+2299.4,3,3.0,46.7,33.14,Suburban,Single Family,398200.0
+2640.4,3,4.0,20.7,5.86,Suburban,Townhouse,541900.0
+1236.1,3,3.0,39.2,18.81,Urban,Condo,324200.0
+1766.4,2,2.0,20.8,5.8,Suburban,Townhouse,426700.0
+1478.7,3,3.0,46.9,5.12,Urban,Single Family,494100.0
+1590.1,1,2.0,14.5,17.17,Urban,Townhouse,413100.0
+2181.0,4,4.0,20.6,31.62,Urban,Single Family,596200.0
+941.0,3,3.0,37.9,9.64,Urban,Condo,298200.0
+2506.3,3,3.0,17.2,1.0,Urban,Single Family,759000.0
+2587.2,2,2.0,18.2,8.17,Suburban,Condo,405500.0
+2004.4,2,2.0,49.7,4.04,Suburban,Single Family,453700.0
+711.2,3,3.0,27.8,9.25,Urban,Single Family,394600.0
+1572.1,2,3.0,34.5,6.27,Urban,Single Family,494900.0
+2865.1,2,2.0,32.2,3.15,Rural,Single Family,449900.0
+600.0,4,3.0,41.4,1.0,Urban,Single Family,362400.0
+1948.4,3,4.0,43.1,1.0,Suburban,Condo,431800.0
+1465.6,3,4.0,28.2,14.5,Suburban,Condo,344200.0
+2616.7,3,3.0,14.7,5.35,Suburban,Single Family,629700.0
+1758.4,4,3.0,1.1,31.94,Rural,Townhouse,314500.0
+2384.3,3,3.0,30.7,38.64,Suburban,Condo,362000.0
+2478.0,4,4.0,41.3,15.66,Rural,Condo,346800.0
+3215.0,4,3.0,22.5,10.37,Rural,Single Family,560200.0
+2032.3,3,3.0,8.2,3.72,Urban,Single Family,677100.0
+2368.1,3,3.0,14.4,6.95,Urban,Condo,511700.0
+1288.7,3,3.0,25.5,9.73,Urban,Single Family,443000.0
+2840.4,3,3.0,41.8,25.76,Suburban,Single Family,553700.0
+1708.9,3,4.0,8.6,12.15,Suburban,Townhouse,397400.0
+1824.8,3,4.0,30.6,3.44,Urban,Single Family,595100.0
+2137.1,3,3.0,37.7,5.99,Urban,Condo,453400.0
+1243.5,2,2.0,46.8,39.14,Suburban,Single Family,245800.0
+2282.7,3,3.0,5.8,2.97,Suburban,Townhouse,565700.0
+2711.1,2,2.0,46.3,16.52,Suburban,Condo,339000.0
+2319.9,3,4.0,30.1,2.04,Rural,Condo,402100.0
+1228.4,3,4.0,38.3,2.34,Urban,Condo,368700.0
+2078.2,4,4.0,2.7,27.32,Suburban,Condo,431700.0
+2580.4,1,1.0,25.3,7.29,Rural,Single Family,357200.0
+1060.8,3,3.0,31.1,7.89,Suburban,Condo,302700.0
+1526.6,3,3.0,15.3,4.77,Suburban,Condo,358100.0
+2658.4,1,2.0,21.6,5.66,Suburban,Single Family,541800.0
+2306.7,2,2.0,27.7,7.02,Urban,Single Family,553800.0
+2388.9,2,2.0,27.6,3.04,Rural,Single Family,413100.0
+3228.5,2,3.0,2.1,2.59,Suburban,Townhouse,640000.0
+2421.8,2,3.0,22.0,18.49,Suburban,Townhouse,447100.0
+2531.6,3,3.0,10.7,4.73,Suburban,Single Family,646200.0
+3722.2,3,4.0,45.8,7.48,Suburban,Single Family,766600.0
+2026.0,1,2.0,48.8,38.19,Urban,Townhouse,315000.0
+1687.2,2,3.0,15.0,1.0,Suburban,Single Family,513000.0
+2398.1,2,3.0,8.8,3.71,Suburban,Condo,444700.0
+2404.6,3,3.0,11.0,8.72,Urban,Single Family,702100.0
+1844.5,3,4.0,23.9,24.57,Suburban,Single Family,467200.0
+1551.2,3,4.0,43.7,18.71,Rural,Single Family,317100.0
+3489.7,2,3.0,25.0,25.77,Suburban,Condo,432900.0
+2339.6,1,2.0,2.8,3.89,Suburban,Condo,405300.0
+1725.3,4,4.0,2.0,9.41,Suburban,Single Family,519100.0
+2681.2,2,3.0,11.4,31.15,Rural,Single Family,462700.0
+2086.7,2,3.0,42.1,21.81,Suburban,Single Family,467000.0
+2003.3,2,3.0,31.1,8.31,Rural,Single Family,389200.0
+2476.1,5,5.0,28.1,1.08,Urban,Townhouse,699400.0
+1400.7,3,3.0,15.9,10.48,Rural,Single Family,313600.0
+2354.5,3,4.0,46.5,1.0,Rural,Single Family,422000.0
+3259.5,5,4.0,16.6,19.98,Suburban,Single Family,788700.0
+2420.4,2,3.0,41.7,32.27,Suburban,Single Family,432800.0
+1931.8,5,5.0,44.8,16.41,Urban,Single Family,578700.0
+1855.9,2,3.0,24.2,3.8,Suburban,Single Family,499900.0
+1912.0,3,3.0,44.7,7.91,Urban,Single Family,585700.0
+2002.7,3,3.0,13.8,8.69,Urban,Single Family,666800.0
+1930.9,3,3.0,32.9,5.16,Rural,Single Family,409500.0
+2681.5,4,4.0,4.4,24.66,Urban,Condo,614900.0
+1144.7,2,2.0,23.7,5.13,Suburban,Single Family,352000.0
+2650.0,5,4.0,10.9,23.22,Urban,Single Family,731900.0
+1929.8,3,4.0,3.1,9.52,Suburban,Single Family,554000.0
+2368.6,3,4.0,0.2,1.62,Suburban,Townhouse,573100.0
+1496.3,5,4.0,16.2,26.05,Urban,Condo,429900.0
+2920.6,2,2.0,29.5,8.28,Suburban,Townhouse,504500.0
+2872.5,4,4.0,22.8,1.24,Rural,Townhouse,452600.0
+2706.6,3,4.0,15.1,26.05,Suburban,Condo,434400.0
+1271.4,3,4.0,49.6,17.95,Rural,Single Family,321900.0
+2630.9,2,3.0,47.0,3.87,Suburban,Condo,462400.0
+2384.8,3,4.0,6.3,6.55,Suburban,Townhouse,539500.0
+1218.9,3,4.0,20.8,30.01,Urban,Single Family,443300.0
+2135.9,3,3.0,32.4,5.01,Urban,Single Family,598900.0
+2361.4,2,2.0,36.7,10.22,Rural,Single Family,396300.0
+2472.5,2,2.0,18.3,19.14,Suburban,Single Family,554300.0
+2252.8,4,4.0,37.3,5.38,Suburban,Condo,404000.0
+2318.9,1,1.0,6.2,23.68,Rural,Single Family,365300.0
+3004.7,3,4.0,16.6,14.43,Urban,Townhouse,706400.0
+2861.1,5,4.0,35.8,9.64,Suburban,Condo,532400.0
+600.0,1,2.0,31.3,8.29,Urban,Single Family,308500.0
+1965.9,2,2.0,41.9,22.36,Rural,Single Family,353500.0
+2054.5,3,4.0,2.3,16.41,Urban,Townhouse,568100.0
+1133.8,2,2.0,8.7,7.77,Urban,Condo,351700.0
+2204.6,3,3.0,2.4,5.0,Suburban,Single Family,587300.0
+2874.3,3,3.0,9.6,5.76,Urban,Single Family,777700.0
+1519.8,3,3.0,0.2,11.8,Rural,Townhouse,328000.0
+2345.1,3,4.0,25.2,1.0,Suburban,Condo,472600.0
+1618.8,3,3.0,26.4,2.12,Urban,Single Family,561600.0
+1760.3,3,4.0,32.9,32.93,Urban,Single Family,472700.0
+3006.9,2,3.0,19.2,18.35,Rural,Condo,353000.0
+1835.3,3,3.0,0.2,16.9,Suburban,Single Family,493900.0
+2418.1,4,3.0,33.7,9.32,Rural,Single Family,428600.0
+1064.7,3,3.0,2.7,3.81,Urban,Townhouse,447900.0
+3230.1,3,4.0,43.3,10.81,Rural,Single Family,529200.0
+2499.5,3,4.0,1.1,1.0,Suburban,Single Family,684200.0
+2044.2,2,3.0,26.5,8.33,Suburban,Townhouse,402000.0
+2483.8,2,3.0,44.7,1.0,Suburban,Townhouse,452400.0
+1332.3,1,2.0,28.6,5.64,Urban,Single Family,444600.0
+2835.9,5,4.0,30.4,50.0,Rural,Single Family,447300.0
+1962.1,2,2.0,34.1,4.72,Rural,Townhouse,306300.0
+2031.6,4,4.0,6.1,14.1,Suburban,Townhouse,496500.0
+1864.8,2,2.0,33.7,6.17,Rural,Condo,286000.0
+1813.2,2,2.0,44.0,1.0,Urban,Townhouse,464300.0
+2552.9,3,4.0,48.7,1.0,Urban,Townhouse,632300.0
+2298.4,3,4.0,22.2,1.94,Urban,Condo,540500.0
+2528.0,4,4.0,17.2,3.03,Suburban,Condo,481400.0
+2144.9,5,4.0,37.7,6.02,Urban,Single Family,740800.0
+2447.7,4,3.0,27.1,3.37,Suburban,Condo,484500.0
+1907.1,2,2.0,12.9,9.06,Urban,Condo,415200.0
+3443.2,4,4.0,8.6,18.05,Suburban,Single Family,796200.0
+1240.6,2,2.0,8.5,1.0,Rural,Single Family,301000.0
+2881.3,4,3.0,23.0,1.78,Suburban,Townhouse,624700.0
+2943.4,3,4.0,8.5,34.43,Urban,Single Family,776200.0
+1655.7,3,4.0,1.0,15.5,Suburban,Townhouse,414500.0
+3443.0,2,3.0,2.6,2.19,Urban,Single Family,899000.0
+2727.4,1,1.0,46.5,1.0,Suburban,Single Family,520100.0
+2713.3,2,2.0,3.6,23.12,Suburban,Single Family,624300.0
+2166.3,4,3.0,3.7,28.56,Suburban,Condo,395600.0
+2024.0,4,4.0,22.6,8.93,Urban,Single Family,700500.0
+2028.5,5,4.0,12.3,9.33,Rural,Townhouse,409600.0
+2376.5,2,3.0,48.1,1.07,Rural,Single Family,372200.0
+2962.7,3,3.0,45.5,8.1,Suburban,Single Family,606700.0
+2255.2,2,3.0,20.2,9.67,Rural,Single Family,408900.0
+1621.4,3,3.0,22.4,33.22,Rural,Single Family,280800.0
+2628.2,3,3.0,18.8,2.27,Urban,Townhouse,653600.0
+2684.3,2,3.0,1.9,5.13,Suburban,Townhouse,569700.0
+2529.7,3,3.0,14.6,7.76,Urban,Single Family,723400.0
+2582.4,2,2.0,6.1,2.21,Suburban,Single Family,581100.0
+1992.9,3,3.0,5.1,18.49,Urban,Townhouse,529000.0
+1611.2,3,3.0,28.0,4.17,Rural,Townhouse,311000.0
+1646.4,2,2.0,4.9,4.11,Suburban,Single Family,463000.0
+1201.4,4,3.0,5.1,18.81,Urban,Townhouse,467900.0
+2287.4,3,3.0,24.0,1.19,Suburban,Single Family,575900.0
+2101.6,4,3.0,22.1,9.37,Suburban,Single Family,516100.0
+1894.8,3,3.0,6.9,4.26,Suburban,Townhouse,451900.0
+600.0,3,4.0,0.2,6.09,Rural,Townhouse,260700.0
+1426.6,3,3.0,9.6,7.92,Urban,Condo,440600.0
+2800.1,4,3.0,11.8,15.74,Suburban,Single Family,681600.0
+1764.5,3,3.0,40.0,11.36,Suburban,Single Family,482400.0
+2359.1,2,3.0,45.8,12.51,Suburban,Townhouse,425700.0
+1343.4,2,2.0,20.3,10.54,Suburban,Single Family,388900.0
+2984.4,3,3.0,20.3,7.93,Urban,Single Family,747500.0
+2066.5,2,2.0,35.6,23.65,Urban,Townhouse,436800.0
+2318.2,2,2.0,31.3,1.0,Suburban,Single Family,489800.0
+3499.0,2,2.0,9.2,13.14,Rural,Single Family,537500.0
+3029.5,3,3.0,5.4,8.05,Urban,Single Family,893400.0
+1972.2,2,3.0,21.9,2.41,Urban,Condo,462300.0
+1805.9,3,3.0,28.2,32.23,Suburban,Single Family,390200.0
+1961.2,4,4.0,6.9,23.16,Rural,Single Family,431700.0
+2445.7,4,4.0,14.7,23.6,Suburban,Single Family,582100.0
+2089.0,3,4.0,15.3,4.9,Urban,Single Family,651900.0
+1920.8,3,3.0,13.1,10.55,Suburban,Single Family,561800.0
+3001.0,3,3.0,23.0,14.43,Suburban,Townhouse,580000.0
+2083.8,3,3.0,32.7,9.59,Suburban,Single Family,511100.0
+3483.8,3,3.0,25.5,12.01,Urban,Single Family,834000.0
+2202.6,2,2.0,10.1,11.82,Urban,Single Family,596700.0
+3185.5,5,4.0,5.1,6.9,Urban,Single Family,973300.0
+2357.2,2,2.0,41.1,5.03,Suburban,Single Family,500600.0
+2708.5,4,4.0,24.0,5.04,Suburban,Townhouse,504300.0
+1729.7,3,4.0,3.1,2.03,Urban,Townhouse,622000.0
+1654.8,2,2.0,12.9,20.85,Suburban,Townhouse,352700.0
+2416.6,3,4.0,40.2,34.54,Suburban,Single Family,499500.0
+2723.4,2,2.0,37.6,8.53,Urban,Condo,520100.0
+2173.3,4,4.0,43.8,9.14,Suburban,Townhouse,483500.0
+1403.9,3,3.0,30.1,50.0,Suburban,Single Family,321000.0
+1361.1,2,3.0,21.1,22.71,Suburban,Single Family,349700.0
+1322.3,2,2.0,21.3,17.69,Rural,Townhouse,206000.0
+1124.8,4,4.0,9.7,3.31,Rural,Single Family,373000.0
+2213.5,2,2.0,32.5,18.3,Urban,Single Family,573100.0
+2802.5,4,4.0,29.3,1.25,Urban,Townhouse,687500.0
+2142.2,4,4.0,7.7,2.93,Urban,Single Family,718800.0
+839.0,3,4.0,44.3,9.57,Urban,Condo,326000.0
+2039.4,2,2.0,18.4,4.69,Suburban,Single Family,477600.0
+2055.6,3,3.0,2.5,6.49,Rural,Single Family,427400.0
+3365.7,4,4.0,16.4,5.4,Rural,Single Family,593100.0
+1304.9,2,3.0,43.5,13.79,Urban,Single Family,398900.0
+1923.4,3,3.0,45.8,5.63,Suburban,Condo,320000.0
+3139.4,2,3.0,24.5,6.88,Urban,Condo,578600.0
+2411.0,3,3.0,47.8,27.31,Suburban,Condo,369700.0
+2476.7,3,3.0,43.8,23.68,Urban,Single Family,602800.0
+2216.5,3,3.0,41.3,1.0,Rural,Single Family,441300.0
+2341.4,3,4.0,43.0,3.68,Rural,Single Family,479700.0
+2601.0,3,3.0,19.1,25.32,Urban,Single Family,701200.0
+1680.5,2,3.0,37.8,1.0,Suburban,Condo,353900.0
+2659.3,2,2.0,28.9,2.82,Suburban,Single Family,560000.0
+1353.7,4,3.0,36.0,11.52,Rural,Single Family,307700.0
+2340.5,3,3.0,8.9,10.79,Suburban,Single Family,578300.0
+2253.7,3,3.0,36.6,7.48,Urban,Townhouse,558300.0
+1792.6,4,4.0,47.9,6.89,Suburban,Single Family,507500.0
+2136.8,2,3.0,15.1,14.09,Urban,Townhouse,536500.0
+1788.9,2,2.0,49.3,15.79,Suburban,Townhouse,318300.0
+1528.4,2,3.0,18.9,19.92,Urban,Condo,378700.0
+1944.9,5,4.0,10.0,8.31,Suburban,Single Family,627600.0
+1509.7,3,3.0,5.6,2.14,Rural,Single Family,402400.0
+2337.2,3,4.0,39.2,10.75,Urban,Single Family,648000.0
+1483.0,1,2.0,27.7,16.21,Suburban,Condo,237900.0
+2562.9,2,2.0,15.4,42.17,Suburban,Condo,338200.0
+1464.7,3,4.0,30.4,8.36,Urban,Townhouse,441600.0

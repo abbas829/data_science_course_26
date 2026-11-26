@@ -1,0 +1,5 @@
+Check,Violations,Status
+Shipment ID Uniqueness,0,PASS
+Exact Duplicates,0,PASS
+Weight Non-Negativity,0,PASS
+Temporal Invariance,0,PASS

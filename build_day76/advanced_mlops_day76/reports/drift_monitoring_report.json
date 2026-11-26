@@ -1,0 +1,21 @@
+{
+    "report_id": "MON-2026-W11-D76",
+    "generated_timestamp_utc": "2026-10-31T03:11:35.399679+00:00",
+    "active_model": {
+        "name": "house_price_valuation",
+        "version": "1.0.0",
+        "sha256": "cd17087a150e4179c958c65e1cab711bdb8de28e4d327ad118a5613d167f986f"
+    },
+    "data_quality_audit": {
+        "production_records_evaluated": 605,
+        "duplicate_rows": 5,
+        "validation_passed": false
+    },
+    "drift_indicators": {
+        "area_sqft_psi": 0.2926,
+        "distance_city_psi": 0.1205,
+        "status": "MODERATE_DRIFT_INVESTIGATING"
+    },
+    "retraining_recommendation": "RETRAIN_CANDIDATE",
+    "alert_level": "WARNING"
+}

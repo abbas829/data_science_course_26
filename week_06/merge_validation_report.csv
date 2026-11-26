@@ -1,0 +1,5 @@
+join_step,type,validate,rows_in,rows_out,status
+Orders + Customers,left,many_to_one,25000,25000,PASSED
+Orders + Items,inner,one_to_many,25000,75010,PASSED
+Items + Products,inner,many_to_one,75010,74890,PASSED
+Items + Marketing,left,many_to_one,74890,74890,PASSED

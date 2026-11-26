@@ -1,0 +1,29 @@
+{
+  "model_name": "CreditRiskLogisticRegression",
+  "version": "1.0.0",
+  "scikit_learn_version": "1.8.0",
+  "training_date": "2026-10-04",
+  "expected_features": [
+    "annual_income",
+    "debt",
+    "loan_amount",
+    "avg_transaction_value",
+    "monthly_spend",
+    "account_balance",
+    "support_calls",
+    "age",
+    "credit_score",
+    "employment_years",
+    "account_age_months",
+    "num_transactions",
+    "discount_rate",
+    "customer_satisfaction",
+    "gender",
+    "education",
+    "employment_type",
+    "city",
+    "customer_segment",
+    "preferred_channel",
+    "device_type"
+  ]
+}

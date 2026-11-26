@@ -1,0 +1,45 @@
+version: '3.8'
+
+services:
+  # 1. Stateless API Controller Service
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: agent_api_service
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_ENV=production
+      - SERVICE_ROLE=api
+      - DATABASE_URL=sqlite:///data/agent_production.db
+    volumes:
+      - ./data:/home/appuser/app/data
+      - ./logs:/home/appuser/app/logs
+    networks:
+      - agent_network
+
+  # 2. Background Agent Worker Service
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: agent_worker_service
+    restart: unless-stopped
+    command: ["python", "-m", "app.agents.orchestrator"]
+    environment:
+      - APP_ENV=production
+      - SERVICE_ROLE=worker
+      - DATABASE_URL=sqlite:///data/agent_production.db
+    volumes:
+      - ./data:/home/appuser/app/data
+      - ./logs:/home/appuser/app/logs
+    networks:
+      - agent_network
+    depends_on:
+      - api
+
+networks:
+  agent_network:
+    driver: bridge

@@ -1,0 +1,34 @@
+{
+    "model_name": "house_price_valuation_pipeline",
+    "model_version": "1.0.0",
+    "algorithm": "RandomForestRegressor",
+    "task": "regression",
+    "target_column": "price",
+    "feature_columns": [
+        "area_sqft",
+        "bedrooms",
+        "bathrooms",
+        "age_years",
+        "distance_to_city_km",
+        "location",
+        "property_type"
+    ],
+    "artifact_filename": "candidate_pipeline.joblib",
+    "artifact_sha256": "cd17087a150e4179c958c65e1cab711bdb8de28e4d327ad118a5613d167f986f",
+    "training_data_fingerprint": "0a32a1879a043426d2553c84fecac9f0168aa79c3a1b2ab9afb3d1ea604bb613",
+    "created_timestamp_utc": "2026-10-31T03:11:31.317284+00:00",
+    "evaluation_metrics": {
+        "validation_mae": 29983.38,
+        "validation_r2": 0.9195,
+        "baseline_mae": 109905.4
+    },
+    "acceptance_status": "APPROVED",
+    "environment": {
+        "python_version": "3.13.7",
+        "platform": "Windows-11-10.0.22621-SP0",
+        "scikit_learn_version": "1.8.0",
+        "numpy_version": "2.4.2",
+        "pandas_version": "3.0.1",
+        "joblib_version": "1.5.3"
+    }
+}

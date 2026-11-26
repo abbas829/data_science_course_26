@@ -1,0 +1,151 @@
+area_sqft,bedrooms,bathrooms,age_years,distance_to_city_km,location,property_type,property_id
+2362.4,3,3.0,27.2,5.13,Suburban,Single Family,CAP-0000
+2632.0,2,3.0,38.9,20.77,Suburban,Single Family,CAP-0001
+2903.6,3,4.0,2.7,10.28,Suburban,Townhouse,CAP-0002
+2398.2,4,4.0,20.8,16.94,Rural,Single Family,CAP-0003
+1647.8,3,3.0,22.3,11.15,Urban,Single Family,CAP-0004
+2411.2,3,4.0,43.6,5.05,Urban,Single Family,CAP-0005
+2585.5,4,4.0,32.0,4.16,Suburban,Single Family,CAP-0006
+1570.2,5,4.0,12.7,10.51,Suburban,Condo,CAP-0007
+796.5,4,4.0,36.3,9.51,Suburban,Single Family,CAP-0008
+2158.1,4,3.0,31.8,24.78,Rural,Townhouse,CAP-0009
+1870.9,5,5.0,38.6,9.83,Rural,Condo,CAP-0010
+2217.7,3,3.0,10.7,8.94,Rural,Single Family,CAP-0011
+2189.2,4,4.0,15.2,9.64,Urban,Single Family,CAP-0012
+2712.0,2,2.0,1.9,5.02,Suburban,Single Family,CAP-0013
+1641.4,3,4.0,23.2,5.84,Urban,Condo,CAP-0014
+1770.2,5,4.0,0.2,1.0,Suburban,Single Family,CAP-0015
+2039.0,4,3.0,24.7,11.95,Suburban,Single Family,CAP-0016
+1115.5,3,3.0,9.9,4.95,Suburban,Single Family,CAP-0017
+3215.7,3,3.0,48.0,14.04,Urban,Single Family,CAP-0018
+1291.3,1,2.0,38.0,6.34,Rural,Condo,CAP-0019
+2212.6,1,2.0,29.8,13.31,Suburban,Condo,CAP-0020
+2462.1,3,3.0,36.3,10.51,Urban,Townhouse,CAP-0021
+3531.9,4,3.0,47.6,29.69,Suburban,Condo,CAP-0022
+3087.4,4,4.0,13.8,1.45,Urban,Single Family,CAP-0023
+1148.2,3,4.0,30.7,4.85,Rural,Townhouse,CAP-0024
+1504.8,3,3.0,29.6,2.74,Suburban,Single Family,CAP-0025
+2393.7,3,4.0,36.2,14.88,Rural,Single Family,CAP-0026
+1310.1,2,3.0,6.9,4.12,Suburban,Condo,CAP-0027
+1649.3,4,3.0,35.5,4.27,Rural,Condo,CAP-0028
+2290.2,2,2.0,28.3,26.04,Rural,Condo,CAP-0029
+810.1,3,3.0,4.1,1.0,Urban,Condo,CAP-0030
+2172.4,1,2.0,43.7,5.64,Suburban,Single Family,CAP-0031
+2702.2,1,1.0,34.1,3.1,Suburban,Single Family,CAP-0032
+2595.0,2,3.0,,1.4,Urban,Townhouse,CAP-0033
+2729.9,4,4.0,33.2,10.58,Suburban,Single Family,CAP-0034
+1848.1,3,3.0,28.7,6.55,Urban,Single Family,CAP-0035
+3148.0,2,3.0,13.8,3.87,Urban,Condo,CAP-0036
+1410.1,3,4.0,15.9,10.09,Urban,Condo,CAP-0037
+2039.4,3,3.0,23.1,10.19,Urban,Single Family,CAP-0038
+3117.4,4,4.0,29.5,5.55,Suburban,Condo,CAP-0039
+2115.1,4,4.0,31.6,45.0,Rural,Condo,CAP-0040
+1953.4,3,3.0,3.1,2.04,Suburban,Townhouse,CAP-0041
+2906.1,3,3.0,22.8,5.51,Urban,Townhouse,CAP-0042
+2285.1,2,3.0,33.5,12.1,Urban,Single Family,CAP-0043
+1150.4,4,4.0,10.6,6.65,Urban,Condo,CAP-0044
+2191.8,5,5.0,21.8,11.82,Suburban,Condo,CAP-0045
+2769.7,2,2.0,6.6,17.86,Urban,Single Family,CAP-0046
+2060.4,5,4.0,13.0,10.98,Urban,Single Family,CAP-0047
+2284.7,3,3.0,12.8,18.98,Urban,Condo,CAP-0048
+1299.1,3,3.0,5.1,1.77,Urban,Single Family,CAP-0049
+2618.1,3,3.0,39.3,13.57,Suburban,Townhouse,CAP-0050
+2897.3,3,4.0,33.9,25.46,Urban,Single Family,CAP-0051
+1673.1,4,4.0,43.5,5.91,Urban,Single Family,CAP-0052
+1673.6,3,3.0,44.7,1.92,Rural,Condo,CAP-0053
+2195.8,4,4.0,25.8,1.71,Urban,Single Family,CAP-0054
+1744.6,3,3.0,6.5,8.93,Suburban,Townhouse,CAP-0055
+1974.5,4,4.0,38.2,1.3,Urban,Single Family,CAP-0056
+2082.2,3,3.0,21.5,20.87,Suburban,Townhouse,CAP-0057
+1727.0,3,3.0,40.6,31.41,Urban,Single Family,CAP-0058
+988.0,3,3.0,2.6,8.44,Suburban,Single Family,CAP-0059
+3154.7,3,4.0,32.3,1.0,Suburban,Townhouse,CAP-0060
+3175.4,4,3.0,1.3,2.64,Suburban,Townhouse,CAP-0061
+2681.2,4,3.0,16.6,29.63,Rural,Single Family,CAP-0062
+1877.7,1,2.0,15.9,4.23,Rural,Condo,CAP-0063
+2059.2,2,2.0,44.6,1.0,Urban,Single Family,CAP-0064
+2086.4,3,4.0,24.5,45.0,Suburban,Townhouse,CAP-0065
+2516.1,3,4.0,21.8,1.0,Suburban,Townhouse,CAP-0066
+1770.5,4,4.0,26.5,4.52,Urban,Condo,CAP-0067
+2534.3,4,4.0,38.4,36.37,Rural,Single Family,CAP-0068
+2779.5,3,3.0,5.2,5.71,Urban,Condo,CAP-0069
+1942.4,3,3.0,37.9,1.0,Suburban,Townhouse,CAP-0070
+1561.0,4,4.0,32.3,10.32,Suburban,Single Family,CAP-0071
+2734.4,3,3.0,8.5,5.86,Urban,Condo,CAP-0072
+1877.2,3,3.0,42.0,3.01,Suburban,Single Family,CAP-0073
+2512.8,1,1.0,21.7,7.29,Urban,Townhouse,CAP-0074
+1546.5,4,3.0,29.7,17.72,Suburban,Townhouse,CAP-0075
+2398.7,3,4.0,13.2,5.55,Rural,Townhouse,CAP-0076
+1990.4,3,3.0,40.8,1.43,Suburban,Single Family,CAP-0077
+2434.6,2,2.0,,4.48,Urban,Condo,CAP-0078
+1940.1,3,4.0,47.4,17.94,Urban,Condo,CAP-0079
+1275.8,3,3.0,4.9,9.84,Suburban,Single Family,CAP-0080
+2060.4,3,4.0,1.8,21.55,Suburban,Condo,CAP-0081
+2226.0,3,3.0,34.4,1.98,Rural,Single Family,CAP-0082
+1311.3,2,2.0,8.8,21.52,Suburban,Single Family,CAP-0083
+2560.0,2,3.0,43.9,2.8,Rural,Townhouse,CAP-0084
+1954.6,5,5.0,,7.58,Urban,Single Family,CAP-0085
+2017.0,3,3.0,43.9,8.72,Urban,Townhouse,CAP-0086
+1408.8,4,4.0,16.9,23.97,Urban,Condo,CAP-0087
+2387.7,2,2.0,19.0,5.94,Suburban,Townhouse,CAP-0088
+1406.1,4,4.0,10.1,1.0,Rural,Condo,CAP-0089
+2100.1,3,4.0,40.9,3.93,Suburban,Single Family,CAP-0090
+1666.6,4,4.0,36.4,8.97,Suburban,Townhouse,CAP-0091
+2303.0,4,3.0,34.0,13.46,Suburban,Condo,CAP-0092
+2909.5,3,3.0,37.8,13.03,Urban,Single Family,CAP-0093
+1932.6,2,2.0,44.4,1.0,Rural,Single Family,CAP-0094
+2605.2,3,3.0,15.9,2.26,Urban,Single Family,CAP-0095
+1241.9,3,4.0,36.6,5.32,Rural,Single Family,CAP-0096
+1525.8,4,3.0,42.3,22.14,Suburban,Single Family,CAP-0097
+3003.5,2,2.0,24.3,13.97,Urban,Townhouse,CAP-0098
+2938.3,2,2.0,15.0,18.22,Urban,Single Family,CAP-0099
+1979.6,3,3.0,15.4,5.53,Urban,Single Family,CAP-0100
+2390.4,3,3.0,41.6,2.28,Suburban,Condo,CAP-0101
+2241.7,5,4.0,46.1,1.0,Suburban,Single Family,CAP-0102
+1766.1,1,1.0,32.3,9.14,Urban,Condo,CAP-0103
+2699.6,1,1.0,26.2,1.0,Suburban,Condo,CAP-0104
+846.6,2,2.0,23.6,28.19,Suburban,Condo,CAP-0105
+2506.2,3,3.0,41.1,5.66,Rural,Single Family,CAP-0106
+2190.6,3,3.0,8.5,1.0,Suburban,Condo,CAP-0107
+3575.3,4,4.0,5.1,7.51,Suburban,Single Family,CAP-0108
+1482.5,3,3.0,25.1,14.1,Suburban,Single Family,CAP-0109
+2920.8,2,3.0,12.1,7.81,Suburban,Townhouse,CAP-0110
+1161.7,3,3.0,26.9,7.29,Urban,Condo,CAP-0111
+2225.6,2,3.0,26.6,16.12,Suburban,Single Family,CAP-0112
+3008.0,2,2.0,31.8,45.0,Urban,Condo,CAP-0113
+2168.6,2,2.0,20.0,13.46,Suburban,Single Family,CAP-0114
+1826.5,4,4.0,8.4,9.46,Urban,Condo,CAP-0115
+3385.0,3,3.0,31.9,8.85,Rural,Townhouse,CAP-0116
+1860.4,4,3.0,31.1,12.5,Urban,Single Family,CAP-0117
+2689.9,3,3.0,40.1,3.29,Rural,Townhouse,CAP-0118
+1927.8,4,4.0,31.1,20.68,Suburban,Single Family,CAP-0119
+2412.4,4,4.0,14.7,1.0,Rural,Single Family,CAP-0120
+3071.2,4,4.0,4.5,13.71,Urban,Single Family,CAP-0121
+2517.7,3,3.0,39.4,5.1,Urban,Single Family,CAP-0122
+2105.1,3,3.0,4.6,11.21,Rural,Single Family,CAP-0123
+2584.7,4,4.0,39.4,7.54,Rural,Single Family,CAP-0124
+1966.6,4,4.0,16.1,10.41,Suburban,Single Family,CAP-0125
+2111.2,4,4.0,28.6,21.63,Suburban,Single Family,CAP-0126
+1778.9,3,3.0,28.8,7.51,Urban,Single Family,CAP-0127
+1670.5,3,3.0,44.9,6.71,Suburban,Single Family,CAP-0128
+3084.3,4,3.0,10.1,12.42,Urban,Condo,CAP-0129
+3062.5,2,2.0,44.8,4.83,Rural,Single Family,CAP-0130
+1927.1,1,2.0,23.2,12.8,Suburban,Townhouse,CAP-0131
+2487.9,3,4.0,24.1,12.5,Suburban,Condo,CAP-0132
+2849.4,2,2.0,,3.67,Suburban,Townhouse,CAP-0133
+2464.7,3,4.0,14.9,29.61,Suburban,Condo,CAP-0134
+2306.0,2,3.0,42.2,13.77,Suburban,Single Family,CAP-0135
+2249.7,3,4.0,2.6,9.83,Urban,Single Family,CAP-0136
+2153.7,3,3.0,44.1,1.0,Urban,Single Family,CAP-0137
+1913.9,3,3.0,38.9,8.27,Suburban,Single Family,CAP-0138
+3241.7,2,2.0,6.2,4.0,Suburban,Townhouse,CAP-0139
+2436.8,2,2.0,24.5,11.83,Suburban,Single Family,CAP-0140
+1911.2,5,5.0,42.7,21.42,Rural,Townhouse,CAP-0141
+2557.1,3,3.0,27.0,4.89,Urban,Condo,CAP-0142
+2039.8,5,4.0,14.2,17.01,Urban,Condo,CAP-0143
+1827.4,3,4.0,8.6,17.34,Rural,Condo,CAP-0144
+1889.8,2,2.0,40.2,1.0,Rural,Single Family,CAP-0145
+2547.7,5,5.0,36.1,2.36,Urban,Single Family,CAP-0146
+1212.9,4,4.0,27.6,4.87,Urban,Townhouse,CAP-0147
+2621.3,2,2.0,20.0,6.99,Urban,Condo,CAP-0148
+2981.3,3,3.0,8.3,5.28,Suburban,Single Family,CAP-0149

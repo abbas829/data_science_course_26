@@ -1,0 +1,7 @@
+# Production Dependency Lockfile for Day 75 Serving
+scikit-learn==1.8.0
+numpy==2.4.2
+pandas==3.0.1
+joblib==1.5.3
+scipy==1.17.1
+matplotlib==3.10.8
